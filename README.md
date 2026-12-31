@@ -1,4 +1,4 @@
-# 幕光 CINEMORA 5.1 · 红裙站长与票根管理
+# 幕光 CINEMORA 5.1 · 站长与票根管理
 
 > **今晚，看一场好电影。**  
 > *A picture house with a printed programme.*
