@@ -1,0 +1,450 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="6400" height="4525" viewBox="0 0 6400 4525" font-family="Microsoft YaHei, msyh, sans-serif">
+<defs>
+<linearGradient id="hdr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071f1c"/><stop offset="0.55" stop-color="#0d2f2a"/><stop offset="1" stop-color="#16473f"/></linearGradient>
+<linearGradient id="ftr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a2723"/><stop offset="1" stop-color="#0e332c"/></linearGradient>
+<linearGradient id="goldg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e3b8"/><stop offset="0.55" stop-color="#e2bf85"/><stop offset="1" stop-color="#c99a57"/></linearGradient>
+<radialGradient id="paper" cx="0.5" cy="0.42" r="0.85"><stop offset="0" stop-color="#faf6ec"/><stop offset="0.7" stop-color="#f5efe2"/><stop offset="1" stop-color="#ece3d1"/></radialGradient>
+<pattern id="dots" width="46" height="46" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.2" fill="#b9a888" opacity="0.30"/></pattern>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0b1f1b" flood-opacity="0.16"/></filter>
+<filter id="soft2" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0b1f1b" flood-opacity="0.14"/></filter>
+</defs>
+<rect x="0" y="0" width="6400" height="4525" fill="url(#paper)"/>
+<rect x="0" y="350" width="6400" height="3740" fill="url(#dots)"/>
+<g opacity="0.16" fill="none" stroke="#e6c88f" stroke-width="2">
+<circle cx="5840" cy="130" r="260"/>
+<circle cx="5840" cy="130" r="420"/>
+<circle cx="5840" cy="130" r="590"/>
+<line x1="6050.0" y1="130.0" x2="6430.0" y2="130.0" stroke-width="1.2"/>
+<line x1="6042.8" y1="184.4" x2="6409.9" y2="282.7" stroke-width="1.2"/>
+<line x1="6021.9" y1="235.0" x2="6351.0" y2="425.0" stroke-width="1.2"/>
+<line x1="5988.5" y1="278.5" x2="6257.2" y2="547.2" stroke-width="1.2"/>
+<line x1="5945.0" y1="311.9" x2="6135.0" y2="641.0" stroke-width="1.2"/>
+<line x1="5894.4" y1="332.8" x2="5992.7" y2="699.9" stroke-width="1.2"/>
+<line x1="5840.0" y1="340.0" x2="5840.0" y2="720.0" stroke-width="1.2"/>
+<line x1="5785.6" y1="332.8" x2="5687.3" y2="699.9" stroke-width="1.2"/>
+<line x1="5735.0" y1="311.9" x2="5545.0" y2="641.0" stroke-width="1.2"/>
+<line x1="5691.5" y1="278.5" x2="5422.8" y2="547.2" stroke-width="1.2"/>
+<line x1="5658.1" y1="235.0" x2="5329.0" y2="425.0" stroke-width="1.2"/>
+<line x1="5637.2" y1="184.4" x2="5270.1" y2="282.7" stroke-width="1.2"/>
+<line x1="5630.0" y1="130.0" x2="5250.0" y2="130.0" stroke-width="1.2"/>
+<line x1="5637.2" y1="75.6" x2="5270.1" y2="-22.7" stroke-width="1.2"/>
+<line x1="5658.1" y1="25.0" x2="5329.0" y2="-165.0" stroke-width="1.2"/>
+<line x1="5691.5" y1="-18.5" x2="5422.8" y2="-287.2" stroke-width="1.2"/>
+<line x1="5735.0" y1="-51.9" x2="5545.0" y2="-381.0" stroke-width="1.2"/>
+<line x1="5785.6" y1="-72.8" x2="5687.3" y2="-439.9" stroke-width="1.2"/>
+<line x1="5840.0" y1="-80.0" x2="5840.0" y2="-460.0" stroke-width="1.2"/>
+<line x1="5894.4" y1="-72.8" x2="5992.7" y2="-439.9" stroke-width="1.2"/>
+<line x1="5945.0" y1="-51.9" x2="6135.0" y2="-381.0" stroke-width="1.2"/>
+<line x1="5988.5" y1="-18.5" x2="6257.2" y2="-287.2" stroke-width="1.2"/>
+<line x1="6021.9" y1="25.0" x2="6351.0" y2="-165.0" stroke-width="1.2"/>
+<line x1="6042.8" y1="75.6" x2="6409.9" y2="-22.7" stroke-width="1.2"/>
+</g>
+<rect x="0" y="0" width="6400" height="350" fill="url(#hdr)"/>
+<rect x="0" y="344" width="6400" height="6" fill="url(#goldg)"/>
+<g opacity="0.9"><path d="M 104 42 L 164 42 L 164 102 L 104 102 Z" fill="none" stroke="#e8c991" stroke-width="3"/><path d="M 117 92 L 117 60 L 134 80 L 151 60 L 151 92" fill="none" stroke="#e8c991" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="190" y="74" font-family="Georgia, serif" font-size="30" fill="#e8c991" letter-spacing="7">CINEMORA  ·  DATABASE DESIGN</text>
+<text x="190" y="116" font-size="27" fill="#cfe3db" letter-spacing="2">幕光影院购票系统 5.2「星盘玻璃与立体影厅」· 数据库概念结构（Chen 表示法）</text>
+<text x="104" y="254" font-size="92" font-weight="700" fill="url(#goldg)" letter-spacing="4">数据库 E-R 结构图</text>
+<text x="108" y="322" font-family="Georgia, serif" font-size="24" fill="#b9d2c9" letter-spacing="3.5">ENTITY–RELATIONSHIP DIAGRAM  ·  CONCEPTUAL DATA MODEL  ·  MYSQL 8.0 INNODB  ·  UTF8MB4</text>
+<rect x="4130" y="62" width="1010" height="84" rx="42" fill="#0b2824" fill-opacity="0.72" stroke="#c9a468" stroke-opacity="0.65" stroke-width="2"/>
+<text x="4172" y="119" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#e9cb96">12</text>
+<text x="4275" y="115" font-size="30" fill="#e9efe9">实体</text>
+<rect x="5210" y="62" width="1010" height="84" rx="42" fill="#0b2824" fill-opacity="0.72" stroke="#c9a468" stroke-opacity="0.65" stroke-width="2"/>
+<text x="5252" y="119" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#e9cb96">16</text>
+<text x="5355" y="115" font-size="30" fill="#e9efe9">联系（另 2 条见注）</text>
+<rect x="4130" y="168" width="1010" height="84" rx="42" fill="#0b2824" fill-opacity="0.72" stroke="#c9a468" stroke-opacity="0.65" stroke-width="2"/>
+<text x="4172" y="225" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#e9cb96">71</text>
+<text x="4275" y="221" font-size="30" fill="#e9efe9">核心属性椭圆</text>
+<rect x="5210" y="168" width="1010" height="84" rx="42" fill="#0b2824" fill-opacity="0.72" stroke="#c9a468" stroke-opacity="0.65" stroke-width="2"/>
+<text x="5252" y="225" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#e9cb96">18</text>
+<text x="5355" y="221" font-size="30" fill="#e9efe9">外键 / 144 列见逻辑图</text>
+<g stroke="#9aa79f" stroke-width="3" opacity="0.9">
+<line x1="3600" y1="2040" x2="3915" y2="2300"/>
+<line x1="4230" y1="2040" x2="3915" y2="2300"/>
+<line x1="3600" y1="1870" x2="3915" y2="2300"/>
+<line x1="4230" y1="1870" x2="3915" y2="2300"/>
+<line x1="3445" y1="1680" x2="3915" y2="2300"/>
+<line x1="4385" y1="1680" x2="3915" y2="2300"/>
+<line x1="2485" y1="3780" x2="2485" y2="3520"/>
+<line x1="2485" y1="3950" x2="2485" y2="3520"/>
+<line x1="2015" y1="3780" x2="2485" y2="3520"/>
+<line x1="2955" y1="3780" x2="2485" y2="3520"/>
+<line x1="2015" y1="3950" x2="2485" y2="3520"/>
+<line x1="2955" y1="3950" x2="2485" y2="3520"/>
+<line x1="1865" y1="3260" x2="2485" y2="3520"/>
+<line x1="3105" y1="3260" x2="2485" y2="3520"/>
+<line x1="740" y1="2040" x2="1055" y2="2300"/>
+<line x1="740" y1="2560" x2="1055" y2="2300"/>
+<line x1="740" y1="1870" x2="1055" y2="2300"/>
+<line x1="585" y1="2300" x2="1055" y2="2300"/>
+<line x1="740" y1="2730" x2="1055" y2="2300"/>
+<line x1="585" y1="1680" x2="1055" y2="2300"/>
+<line x1="585" y1="2920" x2="1055" y2="2300"/>
+<line x1="2485" y1="2040" x2="2485" y2="2300"/>
+<line x1="2485" y1="1870" x2="2485" y2="2300"/>
+<line x1="2485" y1="1680" x2="2485" y2="2300"/>
+<line x1="2170" y1="2560" x2="2485" y2="2300"/>
+<line x1="2800" y1="2560" x2="2485" y2="2300"/>
+<line x1="2170" y1="2730" x2="2485" y2="2300"/>
+<line x1="5345" y1="2560" x2="5345" y2="2300"/>
+<line x1="5345" y1="2730" x2="5345" y2="2300"/>
+<line x1="5345" y1="2920" x2="5345" y2="2300"/>
+<line x1="5030" y1="2040" x2="5345" y2="2300"/>
+<line x1="5660" y1="2040" x2="5345" y2="2300"/>
+<line x1="5030" y1="1870" x2="5345" y2="2300"/>
+<line x1="3915" y1="820" x2="3915" y2="1080"/>
+<line x1="3915" y1="650" x2="3915" y2="1080"/>
+<line x1="3600" y1="1340" x2="3915" y2="1080"/>
+<line x1="4230" y1="1340" x2="3915" y2="1080"/>
+<line x1="4385" y1="1080" x2="3915" y2="1080"/>
+<line x1="4385" y1="940" x2="3915" y2="1080"/>
+<line x1="3600" y1="1510" x2="3915" y2="1080"/>
+<line x1="4230" y1="1510" x2="3915" y2="1080"/>
+<line x1="3915" y1="3780" x2="3915" y2="3520"/>
+<line x1="3915" y1="3950" x2="3915" y2="3520"/>
+<line x1="3600" y1="3260" x2="3915" y2="3520"/>
+<line x1="4230" y1="3260" x2="3915" y2="3520"/>
+<line x1="2485" y1="820" x2="2485" y2="1080"/>
+<line x1="2485" y1="1340" x2="2485" y2="1080"/>
+<line x1="2485" y1="650" x2="2485" y2="1080"/>
+<line x1="2485" y1="1510" x2="2485" y2="1080"/>
+<line x1="2015" y1="1080" x2="2485" y2="1080"/>
+<line x1="2015" y1="940" x2="2485" y2="1080"/>
+<line x1="1055" y1="3780" x2="1055" y2="3520"/>
+<line x1="1055" y1="3950" x2="1055" y2="3520"/>
+<line x1="740" y1="3260" x2="1055" y2="3520"/>
+<line x1="1370" y1="3260" x2="1055" y2="3520"/>
+<line x1="740" y1="3090" x2="1055" y2="3520"/>
+<line x1="1055" y1="820" x2="1055" y2="1080"/>
+<line x1="1055" y1="650" x2="1055" y2="1080"/>
+<line x1="740" y1="1340" x2="1055" y2="1080"/>
+<line x1="5345" y1="820" x2="5345" y2="1080"/>
+<line x1="5345" y1="650" x2="5345" y2="1080"/>
+<line x1="5030" y1="1340" x2="5345" y2="1080"/>
+<line x1="5660" y1="1340" x2="5345" y2="1080"/>
+<line x1="4875" y1="1080" x2="5345" y2="1080"/>
+<line x1="5815" y1="1080" x2="5345" y2="1080"/>
+<line x1="5345" y1="3260" x2="5345" y2="3520"/>
+<line x1="5345" y1="3780" x2="5345" y2="3520"/>
+<line x1="5345" y1="3090" x2="5345" y2="3520"/>
+<line x1="5345" y1="3950" x2="5345" y2="3520"/>
+<line x1="4875" y1="3520" x2="5345" y2="3520"/>
+<line x1="5815" y1="3520" x2="5345" y2="3520"/>
+</g>
+<line x1="1055.0" y1="2225.0" x2="1055.0" y2="1155.0" stroke="#46584f" stroke-width="4.2" stroke-linecap="round"/>
+<line x1="1142.9" y1="2225.0" x2="2397.1" y2="1155.0" stroke="#46584f" stroke-width="4.2" stroke-linecap="round"/>
+<line x1="3705.0" y1="1080.0" x2="2695.0" y2="1080.0" stroke="#46584f" stroke-width="4.2" stroke-linecap="round"/>
+<line x1="1142.9" y1="2375.0" x2="2397.1" y2="3445.0" stroke="#46584f" stroke-width="4.2" stroke-linecap="round"/>
+<line x1="1265.0" y1="2300.0" x2="2275.0" y2="2300.0" stroke="#46584f" stroke-width="4.2" stroke-linecap="round"/>
+<line x1="1055.0" y1="2375.0" x2="1055.0" y2="3445.0" stroke="#46584f" stroke-width="4.2" stroke-linecap="round"/>
+<line x1="3705.0" y1="2300.0" x2="2695.0" y2="2300.0" stroke="#46584f" stroke-width="4.2" stroke-linecap="round"/>
+<line x1="2485.0" y1="3445.0" x2="2485.0" y2="2375.0" stroke="#46584f" stroke-width="4.2" stroke-linecap="round"/>
+<line x1="2275.0" y1="3520.0" x2="1265.0" y2="3520.0" stroke="#46584f" stroke-width="4.2" stroke-dasharray="16 12" stroke-linecap="round"/>
+<line x1="3915.0" y1="1155.0" x2="3915.0" y2="2225.0" stroke="#46584f" stroke-width="4.2" stroke-linecap="round"/>
+<line x1="5135.0" y1="2300.0" x2="4125.0" y2="2300.0" stroke="#46584f" stroke-width="4.2" stroke-linecap="round"/>
+<line x1="5345.0" y1="1155.0" x2="5345.0" y2="2225.0" stroke="#46584f" stroke-width="4.2" stroke-linecap="round"/>
+<line x1="3827.1" y1="2375.0" x2="2572.9" y2="3445.0" stroke="#46584f" stroke-width="4.2" stroke-linecap="round"/>
+<line x1="3915.0" y1="2375.0" x2="3915.0" y2="3445.0" stroke="#46584f" stroke-width="4.2" stroke-linecap="round"/>
+<line x1="4002.9" y1="2375.0" x2="5257.1" y2="3445.0" stroke="#46584f" stroke-width="4.2" stroke-linecap="round"/>
+<line x1="2695.0" y1="3520.0" x2="3705.0" y2="3520.0" stroke="#46584f" stroke-width="4.2" stroke-linecap="round"/>
+<ellipse cx="3600" cy="2040" rx="175" ry="52" fill="#f7e6c1" stroke="#a87b3d" stroke-width="3.4" filter="url(#soft2)"/>
+<text x="3600" y="2052" text-anchor="middle" font-size="34" font-weight="700" fill="#3a2a12">场次ID</text>
+<line x1="3547.0" y1="2065" x2="3653.0" y2="2065" stroke="#3a2a12" stroke-width="3"/>
+<ellipse cx="4230" cy="2040" rx="175" ry="52" fill="#fbf2e0" stroke="#a27328" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="4230" y="2052" text-anchor="middle" font-size="34" fill="#152a25">开始时间</text>
+<ellipse cx="3600" cy="1870" rx="175" ry="52" fill="#fbf2e0" stroke="#a27328" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="3600" y="1882" text-anchor="middle" font-size="34" fill="#152a25">结束时间</text>
+<ellipse cx="4230" cy="1870" rx="175" ry="52" fill="#fbf2e0" stroke="#a27328" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="4230" y="1882" text-anchor="middle" font-size="34" fill="#152a25">基础票价</text>
+<ellipse cx="3445" cy="1680" rx="175" ry="52" fill="#fbf2e0" stroke="#a27328" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="3445" y="1692" text-anchor="middle" font-size="34" fill="#152a25">格式/语言标签</text>
+<ellipse cx="4385" cy="1680" rx="175" ry="52" fill="#fbf2e0" stroke="#a27328" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="4385" y="1692" text-anchor="middle" font-size="34" fill="#152a25">状态</text>
+<ellipse cx="2485" cy="3780" rx="175" ry="52" fill="#f7e6c1" stroke="#a87b3d" stroke-width="3.4" filter="url(#soft2)"/>
+<text x="2485" y="3792" text-anchor="middle" font-size="34" font-weight="700" fill="#3a2a12">订单ID</text>
+<line x1="2432.0" y1="3805" x2="2538.0" y2="3805" stroke="#3a2a12" stroke-width="3"/>
+<ellipse cx="2485" cy="3950" rx="175" ry="52" fill="#e8f4ec" stroke="#2e7352" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="2485" y="3962" text-anchor="middle" font-size="34" font-weight="700" fill="#152a25">订单号（UQ）</text>
+<ellipse cx="2015" cy="3780" rx="175" ry="52" fill="#e8f4ec" stroke="#2e7352" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="2015" y="3792" text-anchor="middle" font-size="34" fill="#152a25">状态</text>
+<ellipse cx="2955" cy="3780" rx="175" ry="52" fill="#e8f4ec" stroke="#2e7352" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="2955" y="3792" text-anchor="middle" font-size="34" fill="#152a25">座位数</text>
+<ellipse cx="2015" cy="3950" rx="175" ry="52" fill="#e8f4ec" stroke="#2e7352" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="2015" y="3962" text-anchor="middle" font-size="34" fill="#152a25">应付总额</text>
+<ellipse cx="2955" cy="3950" rx="175" ry="52" fill="#e8f4ec" stroke="#2e7352" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="2955" y="3962" text-anchor="middle" font-size="34" fill="#152a25">优惠金额</text>
+<ellipse cx="1865" cy="3260" rx="175" ry="52" fill="#e8f4ec" stroke="#2e7352" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="1865" y="3272" text-anchor="middle" font-size="34" fill="#152a25">会员等级</text>
+<ellipse cx="3105" cy="3260" rx="175" ry="52" fill="#e8f4ec" stroke="#2e7352" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="3105" y="3272" text-anchor="middle" font-size="34" fill="#152a25">支付时间</text>
+<ellipse cx="740" cy="2040" rx="175" ry="52" fill="#f7e6c1" stroke="#a87b3d" stroke-width="3.4" filter="url(#soft2)"/>
+<text x="740" y="2052" text-anchor="middle" font-size="34" font-weight="700" fill="#3a2a12">用户ID</text>
+<line x1="687.0" y1="2065" x2="793.0" y2="2065" stroke="#3a2a12" stroke-width="3"/>
+<ellipse cx="740" cy="2560" rx="175" ry="52" fill="#e7f3ef" stroke="#1f6f5c" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="740" y="2572" text-anchor="middle" font-size="34" font-weight="700" fill="#152a25">用户名（UQ）</text>
+<ellipse cx="740" cy="1870" rx="175" ry="52" fill="#e7f3ef" stroke="#1f6f5c" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="740" y="1882" text-anchor="middle" font-size="34" fill="#152a25">显示名</text>
+<ellipse cx="585" cy="2300" rx="175" ry="52" fill="#e7f3ef" stroke="#1f6f5c" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="585" y="2312" text-anchor="middle" font-size="34" fill="#152a25">角色</text>
+<ellipse cx="740" cy="2730" rx="175" ry="52" fill="#e7f3ef" stroke="#1f6f5c" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="740" y="2742" text-anchor="middle" font-size="34" fill="#152a25">会员等级</text>
+<ellipse cx="585" cy="1680" rx="175" ry="52" fill="#e7f3ef" stroke="#1f6f5c" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="585" y="1692" text-anchor="middle" font-size="34" fill="#152a25">钱包余额</text>
+<ellipse cx="585" cy="2920" rx="175" ry="52" fill="#e7f3ef" stroke="#1f6f5c" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="585" y="2932" text-anchor="middle" font-size="34" fill="#152a25">手机号</text>
+<ellipse cx="2485" cy="2040" rx="175" ry="52" fill="#f7e6c1" stroke="#a87b3d" stroke-width="3.4" filter="url(#soft2)"/>
+<text x="2485" y="2052" text-anchor="middle" font-size="34" font-weight="700" fill="#3a2a12">票ID</text>
+<line x1="2449.0" y1="2065" x2="2521.0" y2="2065" stroke="#3a2a12" stroke-width="3"/>
+<ellipse cx="2485" cy="1870" rx="175" ry="52" fill="#e8f4ec" stroke="#2e7352" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="2485" y="1882" text-anchor="middle" font-size="34" font-weight="700" fill="#152a25">票号（UQ）</text>
+<ellipse cx="2485" cy="1680" rx="175" ry="52" fill="#e8f4ec" stroke="#2e7352" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="2485" y="1692" text-anchor="middle" font-size="34" fill="#152a25">座位号</text>
+<ellipse cx="2170" cy="2560" rx="175" ry="52" fill="#e8f4ec" stroke="#2e7352" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="2170" y="2572" text-anchor="middle" font-size="34" fill="#152a25">状态</text>
+<ellipse cx="2800" cy="2560" rx="175" ry="52" fill="#e8f4ec" stroke="#2e7352" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="2800" y="2572" text-anchor="middle" font-size="34" fill="#152a25">二维码载荷</text>
+<ellipse cx="2170" cy="2730" rx="175" ry="52" fill="#e8f4ec" stroke="#2e7352" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="2170" y="2742" text-anchor="middle" font-size="34" fill="#152a25">出票时间</text>
+<ellipse cx="5345" cy="2560" rx="175" ry="52" fill="#f7e6c1" stroke="#a87b3d" stroke-width="3.4" filter="url(#soft2)"/>
+<text x="5345" y="2572" text-anchor="middle" font-size="34" font-weight="700" fill="#3a2a12">影厅ID</text>
+<line x1="5292.0" y1="2585" x2="5398.0" y2="2585" stroke="#3a2a12" stroke-width="3"/>
+<ellipse cx="5345" cy="2730" rx="175" ry="52" fill="#eaf0f8" stroke="#3f5d8a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="5345" y="2742" text-anchor="middle" font-size="34" fill="#152a25">厅名</text>
+<ellipse cx="5345" cy="2920" rx="175" ry="52" fill="#eaf0f8" stroke="#3f5d8a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="5345" y="2932" text-anchor="middle" font-size="34" fill="#152a25">厅类型</text>
+<ellipse cx="5030" cy="2040" rx="175" ry="52" fill="#eaf0f8" stroke="#3f5d8a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="5030" y="2052" text-anchor="middle" font-size="34" fill="#152a25">银幕/声场格式</text>
+<ellipse cx="5660" cy="2040" rx="175" ry="52" fill="#eaf0f8" stroke="#3f5d8a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="5660" y="2052" text-anchor="middle" font-size="34" fill="#152a25">排数×列数</text>
+<ellipse cx="5030" cy="1870" rx="175" ry="52" fill="#eaf0f8" stroke="#3f5d8a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="5030" y="1882" text-anchor="middle" font-size="34" fill="#152a25">状态</text>
+<ellipse cx="3915" cy="820" rx="175" ry="52" fill="#f7e6c1" stroke="#a87b3d" stroke-width="3.4" filter="url(#soft2)"/>
+<text x="3915" y="832" text-anchor="middle" font-size="34" font-weight="700" fill="#3a2a12">影片ID</text>
+<line x1="3862.0" y1="845" x2="3968.0" y2="845" stroke="#3a2a12" stroke-width="3"/>
+<ellipse cx="3915" cy="650" rx="175" ry="52" fill="#f8ebe6" stroke="#8d4a3a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="3915" y="662" text-anchor="middle" font-size="34" font-weight="700" fill="#152a25">别名（UQ）</text>
+<ellipse cx="3600" cy="1340" rx="175" ry="52" fill="#f8ebe6" stroke="#8d4a3a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="3600" y="1352" text-anchor="middle" font-size="34" fill="#152a25">片名</text>
+<ellipse cx="4230" cy="1340" rx="175" ry="52" fill="#f8ebe6" stroke="#8d4a3a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="4230" y="1352" text-anchor="middle" font-size="34" fill="#152a25">类型</text>
+<ellipse cx="4385" cy="1080" rx="175" ry="52" fill="#f8ebe6" stroke="#8d4a3a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="4385" y="1092" text-anchor="middle" font-size="34" fill="#152a25">片长（分钟）</text>
+<ellipse cx="4385" cy="940" rx="175" ry="52" fill="#f8ebe6" stroke="#8d4a3a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="4385" y="952" text-anchor="middle" font-size="34" fill="#152a25">上映日期</text>
+<ellipse cx="3600" cy="1510" rx="175" ry="52" fill="#f8ebe6" stroke="#8d4a3a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="3600" y="1522" text-anchor="middle" font-size="34" fill="#152a25">策展评分</text>
+<ellipse cx="4230" cy="1510" rx="175" ry="52" fill="#f8ebe6" stroke="#8d4a3a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="4230" y="1522" text-anchor="middle" font-size="34" fill="#152a25">状态</text>
+<ellipse cx="3915" cy="3780" rx="175" ry="52" fill="#f7e6c1" stroke="#a87b3d" stroke-width="3.4" filter="url(#soft2)"/>
+<text x="3915" y="3792" text-anchor="middle" font-size="34" font-weight="700" fill="#3a2a12">明细ID</text>
+<line x1="3862.0" y1="3805" x2="3968.0" y2="3805" stroke="#3a2a12" stroke-width="3"/>
+<ellipse cx="3915" cy="3950" rx="175" ry="52" fill="#e8f4ec" stroke="#2e7352" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="3915" y="3962" text-anchor="middle" font-size="34" fill="#152a25">座位号</text>
+<ellipse cx="3600" cy="3260" rx="175" ry="52" fill="#e8f4ec" stroke="#2e7352" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="3600" y="3272" text-anchor="middle" font-size="34" fill="#152a25">座位类型</text>
+<ellipse cx="4230" cy="3260" rx="175" ry="52" fill="#e8f4ec" stroke="#2e7352" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="4230" y="3272" text-anchor="middle" font-size="34" fill="#152a25">成交单价</text>
+<ellipse cx="2485" cy="820" rx="175" ry="52" fill="#f7e6c1" stroke="#a87b3d" stroke-width="3.4" filter="url(#soft2)"/>
+<text x="2485" y="832" text-anchor="middle" font-size="34" font-weight="700" fill="#3a2a12">影评ID</text>
+<line x1="2432.0" y1="845" x2="2538.0" y2="845" stroke="#3a2a12" stroke-width="3"/>
+<ellipse cx="2485" cy="1340" rx="175" ry="52" fill="#f8ebe6" stroke="#8d4a3a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="2485" y="1352" text-anchor="middle" font-size="34" fill="#152a25">评分</text>
+<ellipse cx="2485" cy="650" rx="175" ry="52" fill="#f8ebe6" stroke="#8d4a3a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="2485" y="662" text-anchor="middle" font-size="34" fill="#152a25">内容</text>
+<ellipse cx="2485" cy="1510" rx="175" ry="52" fill="#f8ebe6" stroke="#8d4a3a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="2485" y="1522" text-anchor="middle" font-size="34" fill="#152a25">已购票标识</text>
+<ellipse cx="2015" cy="1080" rx="175" ry="52" fill="#f8ebe6" stroke="#8d4a3a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="2015" y="1092" text-anchor="middle" font-size="34" fill="#152a25">状态</text>
+<ellipse cx="2015" cy="940" rx="175" ry="52" fill="#f8ebe6" stroke="#8d4a3a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="2015" y="952" text-anchor="middle" font-size="34" fill="#152a25">创建时间</text>
+<ellipse cx="1055" cy="3780" rx="175" ry="52" fill="#f7e6c1" stroke="#a87b3d" stroke-width="3.4" filter="url(#soft2)"/>
+<text x="1055" y="3792" text-anchor="middle" font-size="34" font-weight="700" fill="#3a2a12">流水ID</text>
+<line x1="1002.0" y1="3805" x2="1108.0" y2="3805" stroke="#3a2a12" stroke-width="3"/>
+<ellipse cx="1055" cy="3950" rx="175" ry="52" fill="#e7f3ef" stroke="#1f6f5c" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="1055" y="3962" text-anchor="middle" font-size="34" fill="#152a25">交易类型</text>
+<ellipse cx="740" cy="3260" rx="175" ry="52" fill="#e7f3ef" stroke="#1f6f5c" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="740" y="3272" text-anchor="middle" font-size="34" fill="#152a25">金额</text>
+<ellipse cx="1370" cy="3260" rx="175" ry="52" fill="#e7f3ef" stroke="#1f6f5c" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="1370" y="3272" text-anchor="middle" font-size="34" fill="#152a25">变动后余额</text>
+<ellipse cx="740" cy="3090" rx="175" ry="52" fill="#e7f3ef" stroke="#1f6f5c" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="740" y="3102" text-anchor="middle" font-size="34" fill="#152a25">创建时间</text>
+<ellipse cx="1055" cy="820" rx="175" ry="52" fill="#f7e6c1" stroke="#a87b3d" stroke-width="3.4" filter="url(#soft2)"/>
+<text x="1055" y="832" text-anchor="middle" font-size="34" font-weight="700" fill="#3a2a12">令牌哈希</text>
+<line x1="987.0" y1="845" x2="1123.0" y2="845" stroke="#3a2a12" stroke-width="3"/>
+<ellipse cx="1055" cy="650" rx="175" ry="52" fill="#e7f3ef" stroke="#1f6f5c" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="1055" y="662" text-anchor="middle" font-size="34" fill="#152a25">过期时间</text>
+<ellipse cx="740" cy="1340" rx="175" ry="52" fill="#e7f3ef" stroke="#1f6f5c" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="740" y="1352" text-anchor="middle" font-size="34" fill="#152a25">创建时间</text>
+<ellipse cx="5345" cy="820" rx="175" ry="52" fill="#f7e6c1" stroke="#a87b3d" stroke-width="3.4" filter="url(#soft2)"/>
+<text x="5345" y="832" text-anchor="middle" font-size="34" font-weight="700" fill="#3a2a12">影院ID</text>
+<line x1="5292.0" y1="845" x2="5398.0" y2="845" stroke="#3a2a12" stroke-width="3"/>
+<ellipse cx="5345" cy="650" rx="175" ry="52" fill="#eaf0f8" stroke="#3f5d8a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="5345" y="662" text-anchor="middle" font-size="34" font-weight="700" fill="#152a25">别名（UQ）</text>
+<ellipse cx="5030" cy="1340" rx="175" ry="52" fill="#eaf0f8" stroke="#3f5d8a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="5030" y="1352" text-anchor="middle" font-size="34" fill="#152a25">影院名</text>
+<ellipse cx="5660" cy="1340" rx="175" ry="52" fill="#eaf0f8" stroke="#3f5d8a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="5660" y="1352" text-anchor="middle" font-size="34" fill="#152a25">城市</text>
+<ellipse cx="4875" cy="1080" rx="175" ry="52" fill="#eaf0f8" stroke="#3f5d8a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="4875" y="1092" text-anchor="middle" font-size="34" fill="#152a25">地址</text>
+<ellipse cx="5815" cy="1080" rx="175" ry="52" fill="#eaf0f8" stroke="#3f5d8a" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="5815" y="1092" text-anchor="middle" font-size="34" fill="#152a25">状态</text>
+<ellipse cx="5345" cy="3260" rx="175" ry="52" fill="#f7e6c1" stroke="#a87b3d" stroke-width="3.4" filter="url(#soft2)"/>
+<text x="5345" y="3272" text-anchor="middle" font-size="34" font-weight="700" fill="#3a2a12">库存ID</text>
+<line x1="5292.0" y1="3285" x2="5398.0" y2="3285" stroke="#3a2a12" stroke-width="3"/>
+<ellipse cx="5345" cy="3780" rx="175" ry="52" fill="#fbf2e0" stroke="#a27328" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="5345" y="3792" text-anchor="middle" font-size="34" fill="#152a25">座位号</text>
+<ellipse cx="5345" cy="3090" rx="175" ry="52" fill="#fbf2e0" stroke="#a27328" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="5345" y="3102" text-anchor="middle" font-size="34" fill="#152a25">座位类型</text>
+<ellipse cx="5345" cy="3950" rx="175" ry="52" fill="#fbf2e0" stroke="#a27328" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="5345" y="3962" text-anchor="middle" font-size="34" fill="#152a25">票价</text>
+<ellipse cx="4875" cy="3520" rx="175" ry="52" fill="#fbf2e0" stroke="#a27328" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="4875" y="3532" text-anchor="middle" font-size="34" fill="#152a25">状态</text>
+<ellipse cx="5815" cy="3520" rx="175" ry="52" fill="#fbf2e0" stroke="#a27328" stroke-width="2.6" filter="url(#soft2)"/>
+<text x="5815" y="3532" text-anchor="middle" font-size="34" fill="#152a25">锁定到期时间</text>
+<polygon points="1055.0,1612.0 1215.0,1690.0 1055.0,1768.0 895.0,1690.0" fill="#f3e3be" stroke="#a87b3d" stroke-width="3.2" stroke-linejoin="round" filter="url(#soft2)"/>
+<text x="1055.0" y="1701.0" text-anchor="middle" font-size="34" font-weight="700" fill="#2f2412">会话</text>
+<polygon points="1770.0,1612.0 1930.0,1690.0 1770.0,1768.0 1610.0,1690.0" fill="#f3e3be" stroke="#a87b3d" stroke-width="3.2" stroke-linejoin="round" filter="url(#soft2)"/>
+<text x="1770.0" y="1701.0" text-anchor="middle" font-size="34" font-weight="700" fill="#2f2412">发表</text>
+<polygon points="3200.0,1002.0 3360.0,1080.0 3200.0,1158.0 3040.0,1080.0" fill="#f3e3be" stroke="#a87b3d" stroke-width="3.2" stroke-linejoin="round" filter="url(#soft2)"/>
+<text x="3200.0" y="1091.0" text-anchor="middle" font-size="34" font-weight="700" fill="#2f2412">评论</text>
+<polygon points="1770.0,2832.0 1930.0,2910.0 1770.0,2988.0 1610.0,2910.0" fill="#f3e3be" stroke="#a87b3d" stroke-width="3.2" stroke-linejoin="round" filter="url(#soft2)"/>
+<text x="1770.0" y="2921.0" text-anchor="middle" font-size="34" font-weight="700" fill="#2f2412">下单</text>
+<polygon points="1770.0,2222.0 1930.0,2300.0 1770.0,2378.0 1610.0,2300.0" fill="#f3e3be" stroke="#a87b3d" stroke-width="3.2" stroke-linejoin="round" filter="url(#soft2)"/>
+<text x="1770.0" y="2311.0" text-anchor="middle" font-size="34" font-weight="700" fill="#2f2412">持票</text>
+<polygon points="1055.0,2832.0 1215.0,2910.0 1055.0,2988.0 895.0,2910.0" fill="#f3e3be" stroke="#a87b3d" stroke-width="3.2" stroke-linejoin="round" filter="url(#soft2)"/>
+<text x="1055.0" y="2921.0" text-anchor="middle" font-size="34" font-weight="700" fill="#2f2412">记账</text>
+<polygon points="3200.0,2222.0 3360.0,2300.0 3200.0,2378.0 3040.0,2300.0" fill="#f3e3be" stroke="#a87b3d" stroke-width="3.2" stroke-linejoin="round" filter="url(#soft2)"/>
+<text x="3200.0" y="2311.0" text-anchor="middle" font-size="32" font-weight="700" fill="#2f2412">对应场次</text>
+<polygon points="2485.0,2832.0 2645.0,2910.0 2485.0,2988.0 2325.0,2910.0" fill="#f3e3be" stroke="#a87b3d" stroke-width="3.2" stroke-linejoin="round" filter="url(#soft2)"/>
+<text x="2485.0" y="2921.0" text-anchor="middle" font-size="34" font-weight="700" fill="#2f2412">出票</text>
+<polygon points="1770.0,3442.0 1930.0,3520.0 1770.0,3598.0 1610.0,3520.0" fill="#f3e3be" stroke="#a87b3d" stroke-width="3.2" stroke-linejoin="round" filter="url(#soft2)"/>
+<text x="1770.0" y="3531.0" text-anchor="middle" font-size="34" font-weight="700" fill="#2f2412">收付</text>
+<polygon points="3915.0,1612.0 4075.0,1690.0 3915.0,1768.0 3755.0,1690.0" fill="#f3e3be" stroke="#a87b3d" stroke-width="3.2" stroke-linejoin="round" filter="url(#soft2)"/>
+<text x="3915.0" y="1701.0" text-anchor="middle" font-size="34" font-weight="700" fill="#2f2412">排映</text>
+<polygon points="4630.0,2222.0 4790.0,2300.0 4630.0,2378.0 4470.0,2300.0" fill="#f3e3be" stroke="#a87b3d" stroke-width="3.2" stroke-linejoin="round" filter="url(#soft2)"/>
+<text x="4630.0" y="2311.0" text-anchor="middle" font-size="34" font-weight="700" fill="#2f2412">排片</text>
+<polygon points="5345.0,1612.0 5505.0,1690.0 5345.0,1768.0 5185.0,1690.0" fill="#f3e3be" stroke="#a87b3d" stroke-width="3.2" stroke-linejoin="round" filter="url(#soft2)"/>
+<text x="5345.0" y="1701.0" text-anchor="middle" font-size="34" font-weight="700" fill="#2f2412">拥有</text>
+<polygon points="3200.0,2832.0 3360.0,2910.0 3200.0,2988.0 3040.0,2910.0" fill="#f3e3be" stroke="#a87b3d" stroke-width="3.2" stroke-linejoin="round" filter="url(#soft2)"/>
+<text x="3200.0" y="2921.0" text-anchor="middle" font-size="34" font-weight="700" fill="#2f2412">售票</text>
+<polygon points="3915.0,2832.0 4075.0,2910.0 3915.0,2988.0 3755.0,2910.0" fill="#f3e3be" stroke="#a87b3d" stroke-width="3.2" stroke-linejoin="round" filter="url(#soft2)"/>
+<text x="3915.0" y="2921.0" text-anchor="middle" font-size="32" font-weight="700" fill="#2f2412">明细归属</text>
+<polygon points="4630.0,2832.0 4790.0,2910.0 4630.0,2988.0 4470.0,2910.0" fill="#f3e3be" stroke="#a87b3d" stroke-width="3.2" stroke-linejoin="round" filter="url(#soft2)"/>
+<text x="4630.0" y="2921.0" text-anchor="middle" font-size="34" font-weight="700" fill="#2f2412">生成</text>
+<polygon points="3200.0,3442.0 3360.0,3520.0 3200.0,3598.0 3040.0,3520.0" fill="#f3e3be" stroke="#a87b3d" stroke-width="3.2" stroke-linejoin="round" filter="url(#soft2)"/>
+<text x="3200.0" y="3531.0" text-anchor="middle" font-size="34" font-weight="700" fill="#2f2412">包含</text>
+<text x="1091.0" y="1981.6" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="1091.0" y="1420.4" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="1417.7" y="1954.2" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="2075.5" y="1393.0" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="3528.9" y="1055.0" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="2871.1" y="1055.0" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="1464.5" y="2613.0" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="2122.3" y="3174.2" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="1441.1" y="2275.0" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="2098.9" y="2275.0" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="1091.0" y="2640.4" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="1091.0" y="3201.6" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="3528.9" y="2275.0" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="2871.1" y="2275.0" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="2521.0" y="3201.6" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="2521.0" y="2640.4" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="2098.9" y="3495.0" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="1441.1" y="3495.0" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">0..N</text>
+<text x="3951.0" y="1420.4" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="3951.0" y="1981.6" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="4958.9" y="2275.0" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="4301.1" y="2275.0" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="5381.0" y="1420.4" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="5381.0" y="1981.6" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="3505.5" y="2613.0" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="2847.7" y="3174.2" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="3951.0" y="2640.4" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="3951.0" y="3201.6" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="4324.5" y="2613.0" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="4982.3" y="3174.2" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="2871.1" y="3495.0" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="3528.9" y="3495.0" text-anchor="middle" font-size="36" font-weight="700" fill="#7a2f1b" stroke="#f6f1e6" stroke-width="9" paint-order="stroke" stroke-linejoin="round">N</text>
+<rect x="845.0" y="1005.0" width="420" height="150" rx="18" fill="#155245" stroke="#1f6f5c" stroke-width="4" filter="url(#soft)"/>
+<rect x="847.0" y="1007.0" width="416" height="10" rx="5" fill="#d9b579" opacity="0.75"/>
+<text x="1055" y="1092" text-anchor="middle" font-size="46" font-weight="700" fill="#ffffff" letter-spacing="3">认证会话</text>
+<text x="1055" y="1134" text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#f2e3c4" letter-spacing="1.5">auth_sessions</text>
+<rect x="2275.0" y="1005.0" width="420" height="150" rx="18" fill="#6f362a" stroke="#8d4a3a" stroke-width="4" filter="url(#soft)"/>
+<rect x="2277.0" y="1007.0" width="416" height="10" rx="5" fill="#d9b579" opacity="0.75"/>
+<text x="2485" y="1092" text-anchor="middle" font-size="46" font-weight="700" fill="#ffffff" letter-spacing="3">影评</text>
+<text x="2485" y="1134" text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#f2e3c4" letter-spacing="1.5">reviews</text>
+<rect x="3705.0" y="1005.0" width="420" height="150" rx="18" fill="#6f362a" stroke="#8d4a3a" stroke-width="4" filter="url(#soft)"/>
+<rect x="3707.0" y="1007.0" width="416" height="10" rx="5" fill="#d9b579" opacity="0.75"/>
+<text x="3915" y="1092" text-anchor="middle" font-size="46" font-weight="700" fill="#ffffff" letter-spacing="3">影片</text>
+<text x="3915" y="1134" text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#f2e3c4" letter-spacing="1.5">movies</text>
+<rect x="5135.0" y="1005.0" width="420" height="150" rx="18" fill="#2f486c" stroke="#3f5d8a" stroke-width="4" filter="url(#soft)"/>
+<rect x="5137.0" y="1007.0" width="416" height="10" rx="5" fill="#d9b579" opacity="0.75"/>
+<text x="5345" y="1092" text-anchor="middle" font-size="46" font-weight="700" fill="#ffffff" letter-spacing="3">影院</text>
+<text x="5345" y="1134" text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#f2e3c4" letter-spacing="1.5">cinemas</text>
+<rect x="845.0" y="2225.0" width="420" height="150" rx="18" fill="#155245" stroke="#1f6f5c" stroke-width="4" filter="url(#soft)"/>
+<rect x="847.0" y="2227.0" width="416" height="10" rx="5" fill="#d9b579" opacity="0.75"/>
+<text x="1055" y="2312" text-anchor="middle" font-size="46" font-weight="700" fill="#ffffff" letter-spacing="3">用户</text>
+<text x="1055" y="2354" text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#f2e3c4" letter-spacing="1.5">users</text>
+<rect x="2275.0" y="2225.0" width="420" height="150" rx="18" fill="#1f563a" stroke="#2e7352" stroke-width="4" filter="url(#soft)"/>
+<rect x="2277.0" y="2227.0" width="416" height="10" rx="5" fill="#d9b579" opacity="0.75"/>
+<text x="2485" y="2312" text-anchor="middle" font-size="46" font-weight="700" fill="#ffffff" letter-spacing="3">电子票</text>
+<text x="2485" y="2354" text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#f2e3c4" letter-spacing="1.5">tickets</text>
+<rect x="3705.0" y="2225.0" width="420" height="150" rx="18" fill="#7f581b" stroke="#a27328" stroke-width="4" filter="url(#soft)"/>
+<rect x="3707.0" y="2227.0" width="416" height="10" rx="5" fill="#d9b579" opacity="0.75"/>
+<text x="3915" y="2312" text-anchor="middle" font-size="46" font-weight="700" fill="#ffffff" letter-spacing="3">场次</text>
+<text x="3915" y="2354" text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#f2e3c4" letter-spacing="1.5">showtimes</text>
+<rect x="5135.0" y="2225.0" width="420" height="150" rx="18" fill="#2f486c" stroke="#3f5d8a" stroke-width="4" filter="url(#soft)"/>
+<rect x="5137.0" y="2227.0" width="416" height="10" rx="5" fill="#d9b579" opacity="0.75"/>
+<text x="5345" y="2312" text-anchor="middle" font-size="46" font-weight="700" fill="#ffffff" letter-spacing="3">影厅</text>
+<text x="5345" y="2354" text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#f2e3c4" letter-spacing="1.5">halls</text>
+<rect x="845.0" y="3445.0" width="420" height="150" rx="18" fill="#155245" stroke="#1f6f5c" stroke-width="4" filter="url(#soft)"/>
+<rect x="847.0" y="3447.0" width="416" height="10" rx="5" fill="#d9b579" opacity="0.75"/>
+<text x="1055" y="3532" text-anchor="middle" font-size="46" font-weight="700" fill="#ffffff" letter-spacing="3">钱包流水</text>
+<text x="1055" y="3574" text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#f2e3c4" letter-spacing="1.5">wallet_transactions</text>
+<rect x="2275.0" y="3445.0" width="420" height="150" rx="18" fill="#1f563a" stroke="#2e7352" stroke-width="4" filter="url(#soft)"/>
+<rect x="2277.0" y="3447.0" width="416" height="10" rx="5" fill="#d9b579" opacity="0.75"/>
+<text x="2485" y="3532" text-anchor="middle" font-size="46" font-weight="700" fill="#ffffff" letter-spacing="3">订单</text>
+<text x="2485" y="3574" text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#f2e3c4" letter-spacing="1.5">orders</text>
+<rect x="3705.0" y="3445.0" width="420" height="150" rx="18" fill="#1f563a" stroke="#2e7352" stroke-width="4" filter="url(#soft)"/>
+<rect x="3707.0" y="3447.0" width="416" height="10" rx="5" fill="#d9b579" opacity="0.75"/>
+<text x="3915" y="3532" text-anchor="middle" font-size="46" font-weight="700" fill="#ffffff" letter-spacing="3">订单座位</text>
+<text x="3915" y="3574" text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#f2e3c4" letter-spacing="1.5">order_seats</text>
+<rect x="5135.0" y="3445.0" width="420" height="150" rx="18" fill="#7f581b" stroke="#a27328" stroke-width="4" filter="url(#soft)"/>
+<rect x="5137.0" y="3447.0" width="416" height="10" rx="5" fill="#d9b579" opacity="0.75"/>
+<text x="5345" y="3532" text-anchor="middle" font-size="46" font-weight="700" fill="#ffffff" letter-spacing="3">座位库存</text>
+<text x="5345" y="3574" text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#f2e3c4" letter-spacing="1.5">showtime_seats</text>
+<rect x="0" y="4090" width="6400" height="435" fill="url(#ftr)"/>
+<rect x="0" y="4090" width="6400" height="4" fill="url(#goldg)"/>
+<text x="104" y="4148" font-family="Georgia, serif" font-size="27" fill="#e6c88f" letter-spacing="5">LEGEND  ·  图例与读图注释</text>
+<rect x="104" y="4168" width="120" height="60" rx="10" fill="#1c5a4c" stroke="#7fb8a7" stroke-width="2"/>
+<text x="248" y="4210" font-size="30" fill="#eef3ef">实体（矩形）</text>
+<polygon points="560,4164 640,4200 560,4236 480,4200" fill="#f3e3be" stroke="#a87b3d" stroke-width="2.5"/>
+<text x="662" y="4210" font-size="30" fill="#eef3ef">联系（菱形）</text>
+<ellipse cx="1000" cy="4200" rx="86" ry="32" fill="#e7f3ef" stroke="#58a895" stroke-width="2.5"/>
+<text x="1106" y="4210" font-size="30" fill="#eef3ef">属性（椭圆）</text>
+<ellipse cx="1450" cy="4200" rx="96" ry="32" fill="#f7e6c1" stroke="#a87b3d" stroke-width="2.6"/>
+<text x="1450" y="4210" text-anchor="middle" font-size="28" font-weight="700" fill="#3a2a12">主码</text>
+<line x1="1398" y1="4216" x2="1502" y2="4216" stroke="#3a2a12" stroke-width="2.6"/>
+<text x="1566" y="4210" font-size="30" fill="#eef3ef">主码属性（加下划线）</text>
+<ellipse cx="2060" cy="4200" rx="110" ry="32" fill="#f8ebe6" stroke="#a25a46" stroke-width="2.5"/>
+<text x="2060" y="4210" text-anchor="middle" font-size="28" font-weight="700" fill="#40231a">别名（UQ）</text>
+<text x="2192" y="4210" font-size="30" fill="#eef3ef">UQ 候选键</text>
+<line x1="104" y1="4295" x2="380" y2="4295" stroke="#b9d2c9" stroke-width="4"/>
+<text x="160" y="4281" font-size="31" font-weight="700" fill="#f0d9a8">1</text>
+<text x="316" y="4281" font-size="31" font-weight="700" fill="#f0d9a8">N</text>
+<text x="420" y="4304" font-size="30" fill="#eef3ef">联系基数（读作：1 对 N）</text>
+<line x1="1040" y1="4295" x2="1316" y2="4295" stroke="#b9d2c9" stroke-width="4" stroke-dasharray="14 10"/>
+<text x="1095" y="4281" font-size="31" font-weight="700" fill="#f0d9a8">1</text>
+<text x="1216" y="4281" font-size="30" font-weight="700" fill="#f0d9a8">0..N</text>
+<text x="1356" y="4304" font-size="30" fill="#eef3ef">虚线＝可空外键，读作 1 对 0..N</text>
+<text x="104" y="4363" font-size="27" fill="#a9c3ba">椭圆内为该实体的主码与核心属性（概念层）；完整 144 列的具体类型、NOT NULL、默认值、28 条 CHECK 与 45 个索引见《逻辑设计图》。</text>
+<text x="3320" y="4192" font-size="26" fill="#e9efe9">① 概念模型：本图展示 12 个实体、16 条核心联系与 71 个核心属性；完整 12 表 / 144 列 / 18 外键 / 28 CHECK / 45 索引见《逻辑设计图》。</text>
+<text x="3320" y="4228" font-size="26" fill="#bcd2c9">② 本图省略的 2 条外键（逻辑图保留）：showtimes.cinema_id —— 影院 1:N 场次（冗余，由影厅归属决定）；</text>
+<text x="3320" y="4264" font-size="26" fill="#bcd2c9">    showtime_seats.order_id —— 订单 1:0..N 座位库存（可空，订单锁定/售出时回填订单号）。</text>
+<text x="3320" y="4300" font-size="26" fill="#e9efe9">③ 概念上的 M:N 已由关联实体消解：用户—影片「评论」M:N → 影评表（movie_id + user_id 唯一）；订单—座位 M:N → 订单座位表 / 电子票；</text>
+<text x="3320" y="4336" font-size="26" fill="#bcd2c9">    场次—用户「购票」由订单表承载；场次—座位由座位库存表承载。</text>
+<text x="3320" y="4372" font-size="26" fill="#bcd2c9">④ 虚线的「收付」：订单 1:0..N 钱包流水（order_id 可空）——充值、礼金、会员费流水不关联订单；支付/退款流水回填订单号。</text>
+<text x="3320" y="4408" font-size="26" fill="#e9efe9">⑤ 数据来源：cinemora 库 information_schema 实测（2026-12-31）· MySQL 8.0 InnoDB / utf8mb4 · 12 表 · 144 列 · 18 外键 · 28 CHECK · 45 索引。</text>
+<text x="104" y="4499" font-family="Georgia, serif" font-size="24" fill="#7fa79b" letter-spacing="3">CINEMORA 5.2  ·  DATABASE DESIGN  ·  CONCEPTUAL E-R DIAGRAM  ·  CHEN NOTATION</text>
+<text x="6296" y="4499" text-anchor="end" font-family="Georgia, serif" font-size="24" fill="#7fa79b" letter-spacing="2">SOURCE: MYSQL INFORMATION_SCHEMA  ·  6400×4525</text>
+</svg>

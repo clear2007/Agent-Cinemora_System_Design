@@ -1,4 +1,4 @@
-# 幕光 CINEMORA 5.1 · 站长与票根管理
+﻿# 幕光 CINEMORA 5.1 · 站长与票根管理
 
 > **今晚，看一场好电影。**  
 > *A picture house with a printed programme.*
@@ -460,3 +460,17 @@ python tools\media\motion\prepare_hero_films_v42.py --mode verify --film all
 
 **今晚，看一场好电影。**  
 *SEE YOU IN THE DARK.* — CINEMORA 幕光 4.0 · 2026 冬季影展 · 重庆
+
+---
+
+## 数据库设计图（E-R 结构图与逻辑设计图）
+
+数据库设计资料新增于 `cinemora-database-design/` 目录（MySQL 8.0 实测库 `cinemora`：12 表 / 144 列 / 18 外键 / 28 CHECK / 45 索引）：
+
+- **E-R 结构图（Chen 表示法：矩形实体 / 椭圆属性 / 菱形联系 / 1·N 基数）**：[PNG](cinemora-database-design/diagrams/CINEMORA-数据库E-R结构图.png) · [PDF(A2 单页)](cinemora-database-design/diagrams/CINEMORA-数据库E-R结构图.pdf) · [SVG](cinemora-database-design/diagrams/CINEMORA-数据库E-R结构图.svg)
+- **逻辑设计图（12 表 / 144 列 / PK·FK·UQ·NULL / 18 条外键乌鸦脚）**：[PNG](cinemora-database-design/diagrams/CINEMORA-数据库逻辑设计图.png) · [PDF(A2 单页)](cinemora-database-design/diagrams/CINEMORA-数据库逻辑设计图.pdf) · [SVG](cinemora-database-design/diagrams/CINEMORA-数据库逻辑设计图.svg)
+- **说明与关系模式文本版**：[数据库设计图-说明.md](cinemora-database-design/docs/数据库设计图-说明.md) · **元数据/DDL**：[cinemora_schema.json](cinemora-database-design/schema/cinemora_schema.json) · [cinemora_schema.sql](cinemora-database-design/schema/cinemora_schema.sql) · **子目录 README**：[cinemora-database-design/README.md](cinemora-database-design/README.md)
+
+![数据库 E-R 结构图](cinemora-database-design/previews/预览-E-R结构图.jpg)
+
+![数据库逻辑设计图](cinemora-database-design/previews/预览-逻辑设计图.jpg)

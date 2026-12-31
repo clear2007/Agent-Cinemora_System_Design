@@ -1,0 +1,1148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="6400" height="4525" viewBox="0 0 6400 4525" font-family="Microsoft YaHei, msyh, sans-serif">
+<defs>
+<linearGradient id="hdr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071f1c"/><stop offset="0.55" stop-color="#0d2f2a"/><stop offset="1" stop-color="#16473f"/></linearGradient>
+<linearGradient id="ftr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a2723"/><stop offset="1" stop-color="#0e332c"/></linearGradient>
+<linearGradient id="goldg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e3b8"/><stop offset="0.55" stop-color="#e2bf85"/><stop offset="1" stop-color="#c99a57"/></linearGradient>
+<radialGradient id="paper" cx="0.5" cy="0.42" r="0.85"><stop offset="0" stop-color="#faf6ec"/><stop offset="0.7" stop-color="#f5efe2"/><stop offset="1" stop-color="#ece3d1"/></radialGradient>
+<pattern id="dots" width="46" height="46" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.2" fill="#b9a888" opacity="0.26"/></pattern>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0b1f1b" flood-opacity="0.16"/></filter>
+</defs>
+<rect width="6400" height="4525" fill="url(#paper)"/>
+<rect y="350" width="6400" height="3740" fill="url(#dots)"/>
+<g opacity="0.16" fill="none" stroke="#e6c88f" stroke-width="2">
+<circle cx="5840" cy="130" r="260"/>
+<circle cx="5840" cy="130" r="420"/>
+<circle cx="5840" cy="130" r="590"/>
+<line x1="6050.0" y1="130.0" x2="6430.0" y2="130.0" stroke-width="1.2"/>
+<line x1="6042.8" y1="184.4" x2="6409.9" y2="282.7" stroke-width="1.2"/>
+<line x1="6021.9" y1="235.0" x2="6351.0" y2="425.0" stroke-width="1.2"/>
+<line x1="5988.5" y1="278.5" x2="6257.2" y2="547.2" stroke-width="1.2"/>
+<line x1="5945.0" y1="311.9" x2="6135.0" y2="641.0" stroke-width="1.2"/>
+<line x1="5894.4" y1="332.8" x2="5992.7" y2="699.9" stroke-width="1.2"/>
+<line x1="5840.0" y1="340.0" x2="5840.0" y2="720.0" stroke-width="1.2"/>
+<line x1="5785.6" y1="332.8" x2="5687.3" y2="699.9" stroke-width="1.2"/>
+<line x1="5735.0" y1="311.9" x2="5545.0" y2="641.0" stroke-width="1.2"/>
+<line x1="5691.5" y1="278.5" x2="5422.8" y2="547.2" stroke-width="1.2"/>
+<line x1="5658.1" y1="235.0" x2="5329.0" y2="425.0" stroke-width="1.2"/>
+<line x1="5637.2" y1="184.4" x2="5270.1" y2="282.7" stroke-width="1.2"/>
+<line x1="5630.0" y1="130.0" x2="5250.0" y2="130.0" stroke-width="1.2"/>
+<line x1="5637.2" y1="75.6" x2="5270.1" y2="-22.7" stroke-width="1.2"/>
+<line x1="5658.1" y1="25.0" x2="5329.0" y2="-165.0" stroke-width="1.2"/>
+<line x1="5691.5" y1="-18.5" x2="5422.8" y2="-287.2" stroke-width="1.2"/>
+<line x1="5735.0" y1="-51.9" x2="5545.0" y2="-381.0" stroke-width="1.2"/>
+<line x1="5785.6" y1="-72.8" x2="5687.3" y2="-439.9" stroke-width="1.2"/>
+<line x1="5840.0" y1="-80.0" x2="5840.0" y2="-460.0" stroke-width="1.2"/>
+<line x1="5894.4" y1="-72.8" x2="5992.7" y2="-439.9" stroke-width="1.2"/>
+<line x1="5945.0" y1="-51.9" x2="6135.0" y2="-381.0" stroke-width="1.2"/>
+<line x1="5988.5" y1="-18.5" x2="6257.2" y2="-287.2" stroke-width="1.2"/>
+<line x1="6021.9" y1="25.0" x2="6351.0" y2="-165.0" stroke-width="1.2"/>
+<line x1="6042.8" y1="75.6" x2="6409.9" y2="-22.7" stroke-width="1.2"/>
+</g>
+<rect width="6400" height="350" fill="url(#hdr)"/>
+<rect y="344" width="6400" height="6" fill="url(#goldg)"/>
+<g opacity="0.9"><path d="M 104 42 L 164 42 L 164 102 L 104 102 Z" fill="none" stroke="#e8c991" stroke-width="3"/><path d="M 117 92 L 117 60 L 134 80 L 151 60 L 151 92" fill="none" stroke="#e8c991" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="190" y="74" font-family="Georgia, serif" font-size="30" fill="#e8c991" letter-spacing="7">CINEMORA  ·  DATABASE DESIGN</text>
+<text x="190" y="116" font-size="27" fill="#cfe3db" letter-spacing="2">幕光影院购票系统 5.2「星盘玻璃与立体影厅」· 逻辑设计（关系模式 / 表结构 + 主外键）</text>
+<text x="104" y="254" font-size="92" font-weight="700" fill="url(#goldg)" letter-spacing="4">数据库 逻辑设计图</text>
+<text x="108" y="322" font-family="Georgia, serif" font-size="24" fill="#b9d2c9" letter-spacing="3">LOGICAL DATABASE DESIGN  ·  RELATIONAL SCHEMA  ·  CROW'S FOOT NOTATION  ·  MYSQL 8.0 INNODB  ·  UTF8MB4</text>
+<rect x="4130" y="62" width="1010" height="84" rx="42" fill="#0b2824" fill-opacity="0.72" stroke="#c9a468" stroke-opacity="0.65" stroke-width="2"/>
+<text x="4172" y="119" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#e9cb96">12</text>
+<text x="4275" y="115" font-size="30" fill="#e9efe9">数据表（关系）</text>
+<rect x="5210" y="62" width="1010" height="84" rx="42" fill="#0b2824" fill-opacity="0.72" stroke="#c9a468" stroke-opacity="0.65" stroke-width="2"/>
+<text x="5252" y="119" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#e9cb96">144</text>
+<text x="5355" y="115" font-size="30" fill="#e9efe9">字段 / 属性列</text>
+<rect x="4130" y="168" width="1010" height="84" rx="42" fill="#0b2824" fill-opacity="0.72" stroke="#c9a468" stroke-opacity="0.65" stroke-width="2"/>
+<text x="4172" y="225" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#e9cb96">18</text>
+<text x="4275" y="221" font-size="30" fill="#e9efe9">外键关系（乌鸦脚）</text>
+<rect x="5210" y="168" width="1010" height="84" rx="42" fill="#0b2824" fill-opacity="0.72" stroke="#c9a468" stroke-opacity="0.65" stroke-width="2"/>
+<text x="5252" y="225" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#e9cb96">28</text>
+<text x="5355" y="221" font-size="30" fill="#e9efe9">CHECK 约束 · 45 索引</text>
+<path d="M 860.0,2200.0 C 860.0,2132.0 860.0,2132.0 860.0,2064.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 860.0,2200.0 C 860.0,2132.0 860.0,2132.0 860.0,2064.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 5510.0,1944.0 C 5510.0,2072.0 5510.0,2072.0 5510.0,2200.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 5510.0,1944.0 C 5510.0,2072.0 5510.0,2072.0 5510.0,2200.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 3220.0,566.0 C 3185.0,566.0 3185.0,526.0 3150.0,526.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 3220.0,566.0 C 3185.0,566.0 3185.0,526.0 3150.0,526.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 3960.0,864.0 C 3960.0,1112.0 3960.0,1112.0 3960.0,1360.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 3960.0,864.0 C 3960.0,1112.0 3960.0,1112.0 3960.0,1360.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 2794.8,1224.0 C 2794.8,1292.0 3575.2,1292.0 3575.2,1360.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 2794.8,1224.0 C 2794.8,1292.0 3575.2,1292.0 3575.2,1360.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 2025.2,1224.0 C 2025.2,1292.0 1244.8,1292.0 1244.8,1360.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 2025.2,1224.0 C 2025.2,1292.0 1244.8,1292.0 1244.8,1360.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 3150.0,2326.0 C 3185.0,2326.0 3185.0,2286.0 3220.0,2286.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 3150.0,2326.0 C 3185.0,2326.0 3185.0,2286.0 3220.0,2286.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 2025.2,2200.0 C 2025.2,2132.0 1244.8,2132.0 1244.8,2064.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 2025.2,2200.0 C 2025.2,2132.0 1244.8,2132.0 1244.8,2064.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 5125.2,984.0 C 5125.2,1172.0 4344.8,1172.0 4344.8,1360.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 5125.2,984.0 C 5125.2,1172.0 4344.8,1172.0 4344.8,1360.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 4344.8,1944.0 C 4344.8,2072.0 5125.2,2072.0 5125.2,2200.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 4344.8,1944.0 C 4344.8,2072.0 5125.2,2072.0 5125.2,2200.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 4700.0,1566.0 C 4735.0,1566.0 4735.0,1446.0 4770.0,1446.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 4700.0,1566.0 C 4735.0,1566.0 4735.0,1446.0 4770.0,1446.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 3960.0,1944.0 C 3960.0,2072.0 3960.0,2072.0 3960.0,2200.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 3960.0,1944.0 C 3960.0,2072.0 3960.0,2072.0 3960.0,2200.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 2410.0,1360.0 C 2410.0,1292.0 2410.0,1292.0 2410.0,1224.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 2410.0,1360.0 C 2410.0,1292.0 2410.0,1292.0 2410.0,1224.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 3150.0,1606.0 C 3185.0,1606.0 3185.0,1446.0 3220.0,1446.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 3150.0,1606.0 C 3185.0,1606.0 3185.0,1446.0 3220.0,1446.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 1670.0,1566.0 C 1635.0,1566.0 1635.0,1446.0 1600.0,1446.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 1670.0,1566.0 C 1635.0,1566.0 1635.0,1446.0 1600.0,1446.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 1600.0,606.0 C 1635.0,606.0 1635.0,526.0 1670.0,526.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 1600.0,606.0 C 1635.0,606.0 1635.0,526.0 1670.0,526.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 860.0,864.0 C 860.0,1112.0 860.0,1112.0 860.0,1360.0" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 860.0,864.0 C 860.0,1112.0 860.0,1112.0 860.0,1360.0" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-linecap="round"/>
+<rect x="120" y="2200" width="1480" height="264" rx="16" fill="#fffdf8" stroke="#1f6f5c" stroke-width="3" filter="url(#soft)"/>
+<path d="M 136,2200 H 1584 Q 1600,2200 1600,2216 V 2266 H 120 V 2216 Q 120,2200 136,2200 Z" fill="#155245"/>
+<rect x="120" y="2262" width="1480" height="4" fill="#d9b579" opacity="0.8"/>
+<text x="144" y="2246" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#ffffff" letter-spacing="0.5">auth_sessions</text>
+<text x="1576" y="2244" text-anchor="end" font-size="27" fill="#f1e3c5">认证会话  ·  4 列</text>
+<rect x="123" y="2266" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="123" y="2266" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="2266" x2="1597" y2="2266" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="142" y="2275" width="42" height="22" rx="6" fill="#f3dfb4" stroke="#6b4716" stroke-opacity="0.45" stroke-width="1"/>
+<text x="163" y="2292" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#6b4716">PK</text>
+<text x="276" y="2294" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#17241f">token_hash</text>
+<text x="870" y="2293" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">char(64)</text>
+<rect x="123" y="2306" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="2306" x2="1597" y2="2306" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="142" y="2315" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="163" y="2332" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="276" y="2334" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">user_id</text>
+<text x="870" y="2333" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="1330" y="2333" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ users.id</text>
+<rect x="123" y="2346" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="123" y="2346" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="2346" x2="1597" y2="2346" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="2374" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">expires_at</text>
+<text x="870" y="2373" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<rect x="123" y="2386" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="2386" x2="1597" y2="2386" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="2414" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">created_at</text>
+<text x="870" y="2413" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<line x1="123" y1="2426" x2="1597" y2="2426" stroke="#1f6f5c" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="142" y="2447" font-size="21" fill="#66756e">索引 3 · CHECK 0</text>
+<rect x="4770" y="2200" width="1480" height="744" rx="16" fill="#fffdf8" stroke="#3f5d8a" stroke-width="3" filter="url(#soft)"/>
+<path d="M 4786,2200 H 6234 Q 6250,2200 6250,2216 V 2266 H 4770 V 2216 Q 4770,2200 4786,2200 Z" fill="#2f486c"/>
+<rect x="4770" y="2262" width="1480" height="4" fill="#d9b579" opacity="0.8"/>
+<text x="4794" y="2246" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#ffffff" letter-spacing="0.5">cinemas</text>
+<text x="6226" y="2244" text-anchor="end" font-size="27" fill="#f1e3c5">影院  ·  16 列</text>
+<rect x="4773" y="2266" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="2266" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="2266" x2="6247" y2="2266" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="4792" y="2275" width="42" height="22" rx="6" fill="#f3dfb4" stroke="#6b4716" stroke-opacity="0.45" stroke-width="1"/>
+<text x="4813" y="2292" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#6b4716">PK</text>
+<text x="4926" y="2294" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#17241f">id</text>
+<text x="5520" y="2293" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<rect x="4773" y="2306" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="2306" x2="6247" y2="2306" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="4792" y="2315" width="42" height="22" rx="6" fill="#efe4f9" stroke="#5b3d86" stroke-opacity="0.45" stroke-width="1"/>
+<text x="4813" y="2332" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#5b3d86">UQ</text>
+<text x="4926" y="2334" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">slug</text>
+<text x="5520" y="2333" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(80)</text>
+<rect x="4773" y="2346" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="2346" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="2346" x2="6247" y2="2346" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="2374" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">name</text>
+<text x="5520" y="2373" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(100)</text>
+<rect x="4773" y="2386" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="2386" x2="6247" y2="2386" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="2414" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">city</text>
+<text x="5520" y="2413" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(32)</text>
+<rect x="4773" y="2426" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="2426" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="2426" x2="6247" y2="2426" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="2454" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">district</text>
+<text x="5520" y="2453" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(32)</text>
+<rect x="4773" y="2466" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="2466" x2="6247" y2="2466" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="2494" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">address</text>
+<text x="5520" y="2493" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(200)</text>
+<rect x="4773" y="2506" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="2506" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="2506" x2="6247" y2="2506" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="2534" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">latitude</text>
+<text x="5520" y="2533" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">decimal(10,7)</text>
+<text x="6228" y="2533" text-anchor="end" font-family="Georgia, serif" font-size="21" fill="#9a7a45">NULL</text>
+<rect x="4773" y="2546" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="2546" x2="6247" y2="2546" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="2574" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">longitude</text>
+<text x="5520" y="2573" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">decimal(10,7)</text>
+<text x="6228" y="2573" text-anchor="end" font-family="Georgia, serif" font-size="21" fill="#9a7a45">NULL</text>
+<rect x="4773" y="2586" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="2586" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="2586" x2="6247" y2="2586" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="2614" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">phone</text>
+<text x="5520" y="2613" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(32)</text>
+<rect x="4773" y="2626" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="2626" x2="6247" y2="2626" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="2654" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">description</text>
+<text x="5520" y="2653" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(1000)</text>
+<rect x="4773" y="2666" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="2666" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="2666" x2="6247" y2="2666" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="2694" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">facilities</text>
+<text x="5520" y="2693" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(500)</text>
+<rect x="4773" y="2706" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="2706" x2="6247" y2="2706" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="2734" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">accent</text>
+<text x="5520" y="2733" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(16)</text>
+<rect x="4773" y="2746" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="2746" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="2746" x2="6247" y2="2746" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="2774" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">sort_order</text>
+<text x="5520" y="2773" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">int</text>
+<rect x="4773" y="2786" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="2786" x2="6247" y2="2786" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="2814" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">status</text>
+<text x="5520" y="2813" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(16)</text>
+<rect x="4773" y="2826" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="2826" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="2826" x2="6247" y2="2826" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="2854" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">created_at</text>
+<text x="5520" y="2853" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<rect x="4773" y="2866" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="2866" x2="6247" y2="2866" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="2894" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">updated_at</text>
+<text x="5520" y="2893" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<line x1="4773" y1="2906" x2="6247" y2="2906" stroke="#3f5d8a" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="4792" y="2927" font-size="21" fill="#66756e">索引 3 · CHECK 1</text>
+<rect x="4770" y="1360" width="1480" height="584" rx="16" fill="#fffdf8" stroke="#3f5d8a" stroke-width="3" filter="url(#soft)"/>
+<path d="M 4786,1360 H 6234 Q 6250,1360 6250,1376 V 1426 H 4770 V 1376 Q 4770,1360 4786,1360 Z" fill="#2f486c"/>
+<rect x="4770" y="1422" width="1480" height="4" fill="#d9b579" opacity="0.8"/>
+<text x="4794" y="1406" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#ffffff" letter-spacing="0.5">halls</text>
+<text x="6226" y="1404" text-anchor="end" font-size="27" fill="#f1e3c5">影厅  ·  12 列</text>
+<rect x="4773" y="1426" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="1426" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="1426" x2="6247" y2="1426" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="4792" y="1435" width="42" height="22" rx="6" fill="#f3dfb4" stroke="#6b4716" stroke-opacity="0.45" stroke-width="1"/>
+<text x="4813" y="1452" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#6b4716">PK</text>
+<text x="4926" y="1454" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#17241f">id</text>
+<text x="5520" y="1453" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<rect x="4773" y="1466" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="1466" x2="6247" y2="1466" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="4792" y="1475" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="4813" y="1492" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="4926" y="1494" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">cinema_id</text>
+<text x="5520" y="1493" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="5980" y="1493" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ cinemas.id</text>
+<rect x="4773" y="1506" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="1506" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="1506" x2="6247" y2="1506" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="1534" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">name</text>
+<text x="5520" y="1533" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(64)</text>
+<rect x="4773" y="1546" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="1546" x2="6247" y2="1546" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="1574" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">hall_type</text>
+<text x="5520" y="1573" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(64)</text>
+<rect x="4773" y="1586" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="1586" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="1586" x2="6247" y2="1586" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="1614" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">screen_format</text>
+<text x="5520" y="1613" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(64)</text>
+<rect x="4773" y="1626" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="1626" x2="6247" y2="1626" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="1654" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">sound_format</text>
+<text x="5520" y="1653" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(64)</text>
+<rect x="4773" y="1666" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="1666" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="1666" x2="6247" y2="1666" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="1694" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">rows_count</text>
+<text x="5520" y="1693" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">tinyint unsigned</text>
+<rect x="4773" y="1706" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="1706" x2="6247" y2="1706" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="1734" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">cols_count</text>
+<text x="5520" y="1733" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">tinyint unsigned</text>
+<rect x="4773" y="1746" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="1746" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="1746" x2="6247" y2="1746" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="1774" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">aisle_after</text>
+<text x="5520" y="1773" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(100)</text>
+<rect x="4773" y="1786" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="1786" x2="6247" y2="1786" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="1814" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">status</text>
+<text x="5520" y="1813" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(16)</text>
+<rect x="4773" y="1826" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="1826" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="1826" x2="6247" y2="1826" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="1854" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">created_at</text>
+<text x="5520" y="1853" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<rect x="4773" y="1866" width="5" height="40" fill="#3f5d8a" opacity="0.55"/>
+<line x1="4779" y1="1866" x2="6247" y2="1866" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="1894" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">updated_at</text>
+<text x="5520" y="1893" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<line x1="4773" y1="1906" x2="6247" y2="1906" stroke="#3f5d8a" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="4792" y="1927" font-size="21" fill="#66756e">索引 2 · CHECK 3 · 复合唯一 (cinema_id, name)</text>
+<rect x="3220" y="2200" width="1480" height="984" rx="16" fill="#fffdf8" stroke="#8d4a3a" stroke-width="3" filter="url(#soft)"/>
+<path d="M 3236,2200 H 4684 Q 4700,2200 4700,2216 V 2266 H 3220 V 2216 Q 3220,2200 3236,2200 Z" fill="#6f362a"/>
+<rect x="3220" y="2262" width="1480" height="4" fill="#d9b579" opacity="0.8"/>
+<text x="3244" y="2246" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#ffffff" letter-spacing="0.5">movies</text>
+<text x="4676" y="2244" text-anchor="end" font-size="27" fill="#f1e3c5">影片  ·  22 列</text>
+<rect x="3223" y="2266" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="2266" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2266" x2="4697" y2="2266" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="3242" y="2275" width="42" height="22" rx="6" fill="#f3dfb4" stroke="#6b4716" stroke-opacity="0.45" stroke-width="1"/>
+<text x="3263" y="2292" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#6b4716">PK</text>
+<text x="3376" y="2294" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#17241f">id</text>
+<text x="3970" y="2293" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<rect x="3223" y="2306" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2306" x2="4697" y2="2306" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="3242" y="2315" width="42" height="22" rx="6" fill="#efe4f9" stroke="#5b3d86" stroke-opacity="0.45" stroke-width="1"/>
+<text x="3263" y="2332" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#5b3d86">UQ</text>
+<text x="3376" y="2334" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">slug</text>
+<text x="3970" y="2333" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(80)</text>
+<rect x="3223" y="2346" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="2346" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2346" x2="4697" y2="2346" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="2374" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">edition_no</text>
+<text x="3970" y="2373" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(8)</text>
+<rect x="3223" y="2386" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2386" x2="4697" y2="2386" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="2414" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">title</text>
+<text x="3970" y="2413" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(100)</text>
+<rect x="3223" y="2426" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="2426" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2426" x2="4697" y2="2426" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="2454" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">original_title</text>
+<text x="3970" y="2453" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(160)</text>
+<rect x="3223" y="2466" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2466" x2="4697" y2="2466" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="2494" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">tagline</text>
+<text x="3970" y="2493" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(200)</text>
+<rect x="3223" y="2506" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="2506" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2506" x2="4697" y2="2506" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="2534" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">synopsis</text>
+<text x="3970" y="2533" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">text</text>
+<rect x="3223" y="2546" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2546" x2="4697" y2="2546" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="2574" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">director</text>
+<text x="3970" y="2573" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(64)</text>
+<rect x="3223" y="2586" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="2586" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2586" x2="4697" y2="2586" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="2614" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">cast_list</text>
+<text x="3970" y="2613" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(500)</text>
+<rect x="3223" y="2626" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2626" x2="4697" y2="2626" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="2654" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">genre</text>
+<text x="3970" y="2653" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(100)</text>
+<rect x="3223" y="2666" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="2666" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2666" x2="4697" y2="2666" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="2694" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">language</text>
+<text x="3970" y="2693" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(32)</text>
+<rect x="3223" y="2706" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2706" x2="4697" y2="2706" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="2734" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">region</text>
+<text x="3970" y="2733" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(32)</text>
+<rect x="3223" y="2746" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="2746" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2746" x2="4697" y2="2746" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="2774" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">duration_min</text>
+<text x="3970" y="2773" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">smallint</text>
+<rect x="3223" y="2786" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2786" x2="4697" y2="2786" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="2814" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">release_date</text>
+<text x="3970" y="2813" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">date</text>
+<rect x="3223" y="2826" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="2826" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2826" x2="4697" y2="2826" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="2854" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">curator_score</text>
+<text x="3970" y="2853" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">decimal(3,1)</text>
+<rect x="3223" y="2866" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2866" x2="4697" y2="2866" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="2894" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">accent_color</text>
+<text x="3970" y="2893" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(16)</text>
+<rect x="3223" y="2906" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="2906" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2906" x2="4697" y2="2906" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="2934" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">moods</text>
+<text x="3970" y="2933" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(500)</text>
+<rect x="3223" y="2946" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2946" x2="4697" y2="2946" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="2974" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">curator_note</text>
+<text x="3970" y="2973" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(500)</text>
+<rect x="3223" y="2986" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="2986" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="2986" x2="4697" y2="2986" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="3014" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">poster_url</text>
+<text x="3970" y="3013" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(500)</text>
+<rect x="3223" y="3026" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="3026" x2="4697" y2="3026" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="3054" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">status</text>
+<text x="3970" y="3053" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(16)</text>
+<rect x="3223" y="3066" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="3066" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="3066" x2="4697" y2="3066" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="3094" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">created_at</text>
+<text x="3970" y="3093" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<rect x="3223" y="3106" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="3229" y1="3106" x2="4697" y2="3106" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="3134" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">updated_at</text>
+<text x="3970" y="3133" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<line x1="3223" y1="3146" x2="4697" y2="3146" stroke="#8d4a3a" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="3242" y="3167" font-size="21" fill="#66756e">索引 3 · CHECK 3</text>
+<rect x="3220" y="440" width="1480" height="424" rx="16" fill="#fffdf8" stroke="#2e7352" stroke-width="3" filter="url(#soft)"/>
+<path d="M 3236,440 H 4684 Q 4700,440 4700,456 V 506 H 3220 V 456 Q 3220,440 3236,440 Z" fill="#1f563a"/>
+<rect x="3220" y="502" width="1480" height="4" fill="#d9b579" opacity="0.8"/>
+<text x="3244" y="486" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#ffffff" letter-spacing="0.5">order_seats</text>
+<text x="4676" y="484" text-anchor="end" font-size="27" fill="#f1e3c5">订单座位  ·  8 列</text>
+<rect x="3223" y="506" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="506" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="3229" y1="506" x2="4697" y2="506" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="3242" y="515" width="42" height="22" rx="6" fill="#f3dfb4" stroke="#6b4716" stroke-opacity="0.45" stroke-width="1"/>
+<text x="3263" y="532" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#6b4716">PK</text>
+<text x="3376" y="534" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#17241f">id</text>
+<text x="3970" y="533" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<rect x="3223" y="546" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="3229" y1="546" x2="4697" y2="546" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="3242" y="555" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="3263" y="572" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="3376" y="574" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">order_id</text>
+<text x="3970" y="573" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="4430" y="573" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ orders.id</text>
+<rect x="3223" y="586" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="586" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="3229" y1="586" x2="4697" y2="586" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="3242" y="595" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="3263" y="612" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="3376" y="614" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">showtime_id</text>
+<text x="3970" y="613" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="4430" y="613" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ showtimes.id</text>
+<rect x="3223" y="626" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="3229" y1="626" x2="4697" y2="626" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="654" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">seat_no</text>
+<text x="3970" y="653" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(8)</text>
+<rect x="3223" y="666" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="666" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="3229" y1="666" x2="4697" y2="666" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="694" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">row_no</text>
+<text x="3970" y="693" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">tinyint unsigned</text>
+<rect x="3223" y="706" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="3229" y1="706" x2="4697" y2="706" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="734" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">col_no</text>
+<text x="3970" y="733" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">tinyint unsigned</text>
+<rect x="3223" y="746" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="746" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="3229" y1="746" x2="4697" y2="746" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="774" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">seat_type</text>
+<text x="3970" y="773" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(16)</text>
+<rect x="3223" y="786" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="3229" y1="786" x2="4697" y2="786" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="814" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">unit_price</text>
+<text x="3970" y="813" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">decimal(10,2)</text>
+<line x1="3223" y1="826" x2="4697" y2="826" stroke="#2e7352" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="3242" y="847" font-size="21" fill="#66756e">索引 3 · CHECK 1 · 复合唯一 (order_id, seat_no)</text>
+<rect x="1670" y="440" width="1480" height="784" rx="16" fill="#fffdf8" stroke="#2e7352" stroke-width="3" filter="url(#soft)"/>
+<path d="M 1686,440 H 3134 Q 3150,440 3150,456 V 506 H 1670 V 456 Q 1670,440 1686,440 Z" fill="#1f563a"/>
+<rect x="1670" y="502" width="1480" height="4" fill="#d9b579" opacity="0.8"/>
+<text x="1694" y="486" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#ffffff" letter-spacing="0.5">orders</text>
+<text x="3126" y="484" text-anchor="end" font-size="27" fill="#f1e3c5">订单  ·  17 列</text>
+<rect x="1673" y="506" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="506" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="506" x2="3147" y2="506" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="1692" y="515" width="42" height="22" rx="6" fill="#f3dfb4" stroke="#6b4716" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1713" y="532" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#6b4716">PK</text>
+<text x="1826" y="534" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#17241f">id</text>
+<text x="2420" y="533" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<rect x="1673" y="546" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="546" x2="3147" y2="546" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="1692" y="555" width="42" height="22" rx="6" fill="#efe4f9" stroke="#5b3d86" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1713" y="572" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#5b3d86">UQ</text>
+<text x="1826" y="574" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">order_no</text>
+<text x="2420" y="573" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(32)</text>
+<rect x="1673" y="586" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="586" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="586" x2="3147" y2="586" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="1692" y="595" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1713" y="612" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="1826" y="614" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">user_id</text>
+<text x="2420" y="613" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="2880" y="613" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ users.id</text>
+<rect x="1673" y="626" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="626" x2="3147" y2="626" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="1692" y="635" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1713" y="652" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="1826" y="654" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">showtime_id</text>
+<text x="2420" y="653" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="2880" y="653" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ showtimes.id</text>
+<rect x="1673" y="666" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="666" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="666" x2="3147" y2="666" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="694" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">status</text>
+<text x="2420" y="693" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(20)</text>
+<rect x="1673" y="706" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="706" x2="3147" y2="706" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="734" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">seat_count</text>
+<text x="2420" y="733" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">tinyint unsigned</text>
+<rect x="1673" y="746" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="746" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="746" x2="3147" y2="746" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="774" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">total_amount</text>
+<text x="2420" y="773" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">decimal(10,2)</text>
+<rect x="1673" y="786" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="786" x2="3147" y2="786" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="814" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">subtotal</text>
+<text x="2420" y="813" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">decimal(10,2)</text>
+<rect x="1673" y="826" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="826" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="826" x2="3147" y2="826" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="854" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">discount_amount</text>
+<text x="2420" y="853" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">decimal(10,2)</text>
+<rect x="1673" y="866" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="866" x2="3147" y2="866" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="894" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">member_tier</text>
+<text x="2420" y="893" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(16)</text>
+<rect x="1673" y="906" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="906" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="906" x2="3147" y2="906" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="934" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">issued_at</text>
+<text x="2420" y="933" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<text x="3128" y="933" text-anchor="end" font-family="Georgia, serif" font-size="21" fill="#9a7a45">NULL</text>
+<rect x="1673" y="946" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="946" x2="3147" y2="946" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="974" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">stub_deleted_at</text>
+<text x="2420" y="973" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<text x="3128" y="973" text-anchor="end" font-family="Georgia, serif" font-size="21" fill="#9a7a45">NULL</text>
+<rect x="1673" y="986" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="986" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="986" x2="3147" y2="986" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="1014" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">hold_expires_at</text>
+<text x="2420" y="1013" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<rect x="1673" y="1026" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="1026" x2="3147" y2="1026" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="1054" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">paid_at</text>
+<text x="2420" y="1053" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<text x="3128" y="1053" text-anchor="end" font-family="Georgia, serif" font-size="21" fill="#9a7a45">NULL</text>
+<rect x="1673" y="1066" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="1066" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="1066" x2="3147" y2="1066" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="1094" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">closed_at</text>
+<text x="2420" y="1093" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<text x="3128" y="1093" text-anchor="end" font-family="Georgia, serif" font-size="21" fill="#9a7a45">NULL</text>
+<rect x="1673" y="1106" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="1106" x2="3147" y2="1106" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="1134" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">created_at</text>
+<text x="2420" y="1133" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<rect x="1673" y="1146" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="1146" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="1146" x2="3147" y2="1146" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="1174" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">updated_at</text>
+<text x="2420" y="1173" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<line x1="1673" y1="1186" x2="3147" y2="1186" stroke="#2e7352" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="1692" y="1207" font-size="21" fill="#66756e">索引 7 · CHECK 4</text>
+<rect x="1670" y="2200" width="1480" height="464" rx="16" fill="#fffdf8" stroke="#8d4a3a" stroke-width="3" filter="url(#soft)"/>
+<path d="M 1686,2200 H 3134 Q 3150,2200 3150,2216 V 2266 H 1670 V 2216 Q 1670,2200 1686,2200 Z" fill="#6f362a"/>
+<rect x="1670" y="2262" width="1480" height="4" fill="#d9b579" opacity="0.8"/>
+<text x="1694" y="2246" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#ffffff" letter-spacing="0.5">reviews</text>
+<text x="3126" y="2244" text-anchor="end" font-size="27" fill="#f1e3c5">影评  ·  9 列</text>
+<rect x="1673" y="2266" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="2266" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="1679" y1="2266" x2="3147" y2="2266" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="1692" y="2275" width="42" height="22" rx="6" fill="#f3dfb4" stroke="#6b4716" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1713" y="2292" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#6b4716">PK</text>
+<text x="1826" y="2294" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#17241f">id</text>
+<text x="2420" y="2293" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<rect x="1673" y="2306" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="1679" y1="2306" x2="3147" y2="2306" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="1692" y="2315" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1713" y="2332" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="1826" y="2334" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">movie_id</text>
+<text x="2420" y="2333" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="2880" y="2333" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ movies.id</text>
+<rect x="1673" y="2346" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="2346" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="1679" y1="2346" x2="3147" y2="2346" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="1692" y="2355" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1713" y="2372" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="1826" y="2374" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">user_id</text>
+<text x="2420" y="2373" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="2880" y="2373" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ users.id</text>
+<rect x="1673" y="2386" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="1679" y1="2386" x2="3147" y2="2386" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="2414" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">rating</text>
+<text x="2420" y="2413" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">tinyint unsigned</text>
+<rect x="1673" y="2426" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="2426" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="1679" y1="2426" x2="3147" y2="2426" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="2454" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">content</text>
+<text x="2420" y="2453" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(500)</text>
+<rect x="1673" y="2466" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="1679" y1="2466" x2="3147" y2="2466" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="2494" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">verified_purchase</text>
+<text x="2420" y="2493" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">tinyint(1)</text>
+<rect x="1673" y="2506" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="2506" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="1679" y1="2506" x2="3147" y2="2506" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="2534" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">status</text>
+<text x="2420" y="2533" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(16)</text>
+<rect x="1673" y="2546" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="1679" y1="2546" x2="3147" y2="2546" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="2574" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">created_at</text>
+<text x="2420" y="2573" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<rect x="1673" y="2586" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="2586" width="5" height="40" fill="#8d4a3a" opacity="0.55"/>
+<line x1="1679" y1="2586" x2="3147" y2="2586" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="2614" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">updated_at</text>
+<text x="2420" y="2613" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<line x1="1673" y1="2626" x2="3147" y2="2626" stroke="#8d4a3a" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="1692" y="2647" font-size="21" fill="#66756e">索引 4 · CHECK 3 · 复合唯一 (movie_id, user_id)</text>
+<rect x="4770" y="440" width="1480" height="544" rx="16" fill="#fffdf8" stroke="#a27328" stroke-width="3" filter="url(#soft)"/>
+<path d="M 4786,440 H 6234 Q 6250,440 6250,456 V 506 H 4770 V 456 Q 4770,440 4786,440 Z" fill="#7f581b"/>
+<rect x="4770" y="502" width="1480" height="4" fill="#d9b579" opacity="0.8"/>
+<text x="4794" y="486" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#ffffff" letter-spacing="0.5">showtime_seats</text>
+<text x="6226" y="484" text-anchor="end" font-size="27" fill="#f1e3c5">座位库存  ·  11 列</text>
+<rect x="4773" y="506" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="506" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="4779" y1="506" x2="6247" y2="506" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="4792" y="515" width="42" height="22" rx="6" fill="#f3dfb4" stroke="#6b4716" stroke-opacity="0.45" stroke-width="1"/>
+<text x="4813" y="532" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#6b4716">PK</text>
+<text x="4926" y="534" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#17241f">id</text>
+<text x="5520" y="533" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<rect x="4773" y="546" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="4779" y1="546" x2="6247" y2="546" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="4792" y="555" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="4813" y="572" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="4926" y="574" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">showtime_id</text>
+<text x="5520" y="573" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="5980" y="573" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ showtimes.id</text>
+<rect x="4773" y="586" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="586" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="4779" y1="586" x2="6247" y2="586" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="614" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">seat_no</text>
+<text x="5520" y="613" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(8)</text>
+<rect x="4773" y="626" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="4779" y1="626" x2="6247" y2="626" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="654" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">row_no</text>
+<text x="5520" y="653" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">tinyint unsigned</text>
+<rect x="4773" y="666" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="666" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="4779" y1="666" x2="6247" y2="666" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="694" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">col_no</text>
+<text x="5520" y="693" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">tinyint unsigned</text>
+<rect x="4773" y="706" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="4779" y1="706" x2="6247" y2="706" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="734" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">seat_type</text>
+<text x="5520" y="733" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(16)</text>
+<rect x="4773" y="746" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="746" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="4779" y1="746" x2="6247" y2="746" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="774" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">price</text>
+<text x="5520" y="773" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">decimal(10,2)</text>
+<rect x="4773" y="786" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="4779" y1="786" x2="6247" y2="786" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="814" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">status</text>
+<text x="5520" y="813" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(16)</text>
+<rect x="4773" y="826" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="826" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="4779" y1="826" x2="6247" y2="826" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="4792" y="835" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="4813" y="852" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="4926" y="854" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">order_id</text>
+<text x="5520" y="853" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="5980" y="853" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ orders.id</text>
+<text x="6228" y="853" text-anchor="end" font-family="Georgia, serif" font-size="21" fill="#9a7a45">NULL</text>
+<rect x="4773" y="866" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="4779" y1="866" x2="6247" y2="866" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="894" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">lock_expires_at</text>
+<text x="5520" y="893" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<text x="6228" y="893" text-anchor="end" font-family="Georgia, serif" font-size="21" fill="#9a7a45">NULL</text>
+<rect x="4773" y="906" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="4773" y="906" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="4779" y1="906" x2="6247" y2="906" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="4926" y="934" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">updated_at</text>
+<text x="5520" y="933" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<line x1="4773" y1="946" x2="6247" y2="946" stroke="#a27328" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="4792" y="967" font-size="21" fill="#66756e">索引 5 · CHECK 3 · 复合唯一 (showtime_id, seat_no)</text>
+<rect x="3220" y="1360" width="1480" height="584" rx="16" fill="#fffdf8" stroke="#a27328" stroke-width="3" filter="url(#soft)"/>
+<path d="M 3236,1360 H 4684 Q 4700,1360 4700,1376 V 1426 H 3220 V 1376 Q 3220,1360 3236,1360 Z" fill="#7f581b"/>
+<rect x="3220" y="1422" width="1480" height="4" fill="#d9b579" opacity="0.8"/>
+<text x="3244" y="1406" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#ffffff" letter-spacing="0.5">showtimes</text>
+<text x="4676" y="1404" text-anchor="end" font-size="27" fill="#f1e3c5">场次  ·  12 列</text>
+<rect x="3223" y="1426" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="1426" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="3229" y1="1426" x2="4697" y2="1426" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="3242" y="1435" width="42" height="22" rx="6" fill="#f3dfb4" stroke="#6b4716" stroke-opacity="0.45" stroke-width="1"/>
+<text x="3263" y="1452" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#6b4716">PK</text>
+<text x="3376" y="1454" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#17241f">id</text>
+<text x="3970" y="1453" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<rect x="3223" y="1466" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="3229" y1="1466" x2="4697" y2="1466" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="3242" y="1475" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="3263" y="1492" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="3376" y="1494" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">movie_id</text>
+<text x="3970" y="1493" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="4430" y="1493" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ movies.id</text>
+<rect x="3223" y="1506" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="1506" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="3229" y1="1506" x2="4697" y2="1506" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="3242" y="1515" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="3263" y="1532" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="3376" y="1534" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">cinema_id</text>
+<text x="3970" y="1533" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="4430" y="1533" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ cinemas.id</text>
+<rect x="3223" y="1546" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="3229" y1="1546" x2="4697" y2="1546" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="3242" y="1555" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="3263" y="1572" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="3376" y="1574" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">hall_id</text>
+<text x="3970" y="1573" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="4430" y="1573" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ halls.id</text>
+<rect x="3223" y="1586" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="1586" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="3229" y1="1586" x2="4697" y2="1586" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="1614" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">starts_at</text>
+<text x="3970" y="1613" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<rect x="3223" y="1626" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="3229" y1="1626" x2="4697" y2="1626" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="1654" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">ends_at</text>
+<text x="3970" y="1653" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<rect x="3223" y="1666" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="1666" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="3229" y1="1666" x2="4697" y2="1666" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="1694" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">price</text>
+<text x="3970" y="1693" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">decimal(10,2)</text>
+<rect x="3223" y="1706" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="3229" y1="1706" x2="4697" y2="1706" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="1734" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">format_label</text>
+<text x="3970" y="1733" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(80)</text>
+<rect x="3223" y="1746" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="1746" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="3229" y1="1746" x2="4697" y2="1746" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="1774" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">language_label</text>
+<text x="3970" y="1773" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(80)</text>
+<rect x="3223" y="1786" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="3229" y1="1786" x2="4697" y2="1786" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="1814" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">status</text>
+<text x="3970" y="1813" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(16)</text>
+<rect x="3223" y="1826" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="3223" y="1826" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="3229" y1="1826" x2="4697" y2="1826" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="1854" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">created_at</text>
+<text x="3970" y="1853" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<rect x="3223" y="1866" width="5" height="40" fill="#a27328" opacity="0.55"/>
+<line x1="3229" y1="1866" x2="4697" y2="1866" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="3376" y="1894" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">updated_at</text>
+<text x="3970" y="1893" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<line x1="3223" y1="1906" x2="4697" y2="1906" stroke="#a27328" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="3242" y="1927" font-size="21" fill="#66756e">索引 5 · CHECK 3</text>
+<rect x="1670" y="1360" width="1480" height="504" rx="16" fill="#fffdf8" stroke="#2e7352" stroke-width="3" filter="url(#soft)"/>
+<path d="M 1686,1360 H 3134 Q 3150,1360 3150,1376 V 1426 H 1670 V 1376 Q 1670,1360 1686,1360 Z" fill="#1f563a"/>
+<rect x="1670" y="1422" width="1480" height="4" fill="#d9b579" opacity="0.8"/>
+<text x="1694" y="1406" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#ffffff" letter-spacing="0.5">tickets</text>
+<text x="3126" y="1404" text-anchor="end" font-size="27" fill="#f1e3c5">电子票  ·  10 列</text>
+<rect x="1673" y="1426" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="1426" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="1426" x2="3147" y2="1426" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="1692" y="1435" width="42" height="22" rx="6" fill="#f3dfb4" stroke="#6b4716" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1713" y="1452" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#6b4716">PK</text>
+<text x="1826" y="1454" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#17241f">id</text>
+<text x="2420" y="1453" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<rect x="1673" y="1466" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="1466" x2="3147" y2="1466" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="1692" y="1475" width="42" height="22" rx="6" fill="#efe4f9" stroke="#5b3d86" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1713" y="1492" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#5b3d86">UQ</text>
+<text x="1826" y="1494" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">ticket_no</text>
+<text x="2420" y="1493" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(32)</text>
+<rect x="1673" y="1506" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="1506" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="1506" x2="3147" y2="1506" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="1692" y="1515" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1713" y="1532" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="1826" y="1534" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">order_id</text>
+<text x="2420" y="1533" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="2880" y="1533" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ orders.id</text>
+<rect x="1673" y="1546" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="1546" x2="3147" y2="1546" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="1692" y="1555" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1713" y="1572" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="1826" y="1574" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">user_id</text>
+<text x="2420" y="1573" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="2880" y="1573" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ users.id</text>
+<rect x="1673" y="1586" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="1586" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="1586" x2="3147" y2="1586" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="1692" y="1595" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="1713" y="1612" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="1826" y="1614" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">showtime_id</text>
+<text x="2420" y="1613" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="2880" y="1613" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ showtimes.id</text>
+<rect x="1673" y="1626" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="1626" x2="3147" y2="1626" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="1654" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">seat_no</text>
+<text x="2420" y="1653" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(8)</text>
+<rect x="1673" y="1666" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="1666" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="1666" x2="3147" y2="1666" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="1694" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">status</text>
+<text x="2420" y="1693" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(16)</text>
+<rect x="1673" y="1706" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="1706" x2="3147" y2="1706" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="1734" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">qr_payload</text>
+<text x="2420" y="1733" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(255)</text>
+<rect x="1673" y="1746" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="1673" y="1746" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="1746" x2="3147" y2="1746" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="1774" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">issued_at</text>
+<text x="2420" y="1773" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<rect x="1673" y="1786" width="5" height="40" fill="#2e7352" opacity="0.55"/>
+<line x1="1679" y1="1786" x2="3147" y2="1786" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="1826" y="1814" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">used_at</text>
+<text x="2420" y="1813" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<text x="3128" y="1813" text-anchor="end" font-family="Georgia, serif" font-size="21" fill="#9a7a45">NULL</text>
+<line x1="1673" y1="1826" x2="3147" y2="1826" stroke="#2e7352" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="1692" y="1847" font-size="21" fill="#66756e">索引 5 · CHECK 1 · 复合唯一 (order_id, seat_no)</text>
+<rect x="120" y="1360" width="1480" height="704" rx="16" fill="#fffdf8" stroke="#1f6f5c" stroke-width="3" filter="url(#soft)"/>
+<path d="M 136,1360 H 1584 Q 1600,1360 1600,1376 V 1426 H 120 V 1376 Q 120,1360 136,1360 Z" fill="#155245"/>
+<rect x="120" y="1422" width="1480" height="4" fill="#d9b579" opacity="0.8"/>
+<text x="144" y="1406" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#ffffff" letter-spacing="0.5">users</text>
+<text x="1576" y="1404" text-anchor="end" font-size="27" fill="#f1e3c5">用户  ·  15 列</text>
+<rect x="123" y="1426" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="123" y="1426" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="1426" x2="1597" y2="1426" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="142" y="1435" width="42" height="22" rx="6" fill="#f3dfb4" stroke="#6b4716" stroke-opacity="0.45" stroke-width="1"/>
+<text x="163" y="1452" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#6b4716">PK</text>
+<text x="276" y="1454" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#17241f">id</text>
+<text x="870" y="1453" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<rect x="123" y="1466" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="1466" x2="1597" y2="1466" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="142" y="1475" width="42" height="22" rx="6" fill="#efe4f9" stroke="#5b3d86" stroke-opacity="0.45" stroke-width="1"/>
+<text x="163" y="1492" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#5b3d86">UQ</text>
+<text x="276" y="1494" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">username</text>
+<text x="870" y="1493" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(32)</text>
+<rect x="123" y="1506" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="123" y="1506" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="1506" x2="1597" y2="1506" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="1534" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">password_hash</text>
+<text x="870" y="1533" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(255)</text>
+<rect x="123" y="1546" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="1546" x2="1597" y2="1546" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="1574" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">display_name</text>
+<text x="870" y="1573" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(64)</text>
+<rect x="123" y="1586" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="123" y="1586" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="1586" x2="1597" y2="1586" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="1614" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">phone</text>
+<text x="870" y="1613" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(32)</text>
+<text x="1578" y="1613" text-anchor="end" font-family="Georgia, serif" font-size="21" fill="#9a7a45">NULL</text>
+<rect x="123" y="1626" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="1626" x2="1597" y2="1626" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="1654" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">avatar_url</text>
+<text x="870" y="1653" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">mediumtext</text>
+<text x="1578" y="1653" text-anchor="end" font-family="Georgia, serif" font-size="21" fill="#9a7a45">NULL</text>
+<rect x="123" y="1666" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="123" y="1666" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="1666" x2="1597" y2="1666" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="1694" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">member_tier</text>
+<text x="870" y="1693" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(16)</text>
+<rect x="123" y="1706" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="1706" x2="1597" y2="1706" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="1734" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">member_expires_at</text>
+<text x="870" y="1733" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<text x="1578" y="1733" text-anchor="end" font-family="Georgia, serif" font-size="21" fill="#9a7a45">NULL</text>
+<rect x="123" y="1746" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="123" y="1746" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="1746" x2="1597" y2="1746" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="1774" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">member_since</text>
+<text x="870" y="1773" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<text x="1578" y="1773" text-anchor="end" font-family="Georgia, serif" font-size="21" fill="#9a7a45">NULL</text>
+<rect x="123" y="1786" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="1786" x2="1597" y2="1786" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="1814" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">student_school</text>
+<text x="870" y="1813" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(80)</text>
+<text x="1578" y="1813" text-anchor="end" font-family="Georgia, serif" font-size="21" fill="#9a7a45">NULL</text>
+<rect x="123" y="1826" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="123" y="1826" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="1826" x2="1597" y2="1826" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="1854" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">student_no</text>
+<text x="870" y="1853" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(32)</text>
+<text x="1578" y="1853" text-anchor="end" font-family="Georgia, serif" font-size="21" fill="#9a7a45">NULL</text>
+<rect x="123" y="1866" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="1866" x2="1597" y2="1866" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="1894" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">role</text>
+<text x="870" y="1893" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(16)</text>
+<rect x="123" y="1906" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="123" y="1906" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="1906" x2="1597" y2="1906" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="1934" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">balance</text>
+<text x="870" y="1933" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">decimal(10,2)</text>
+<rect x="123" y="1946" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="1946" x2="1597" y2="1946" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="1974" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">created_at</text>
+<text x="870" y="1973" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<rect x="123" y="1986" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="123" y="1986" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="1986" x2="1597" y2="1986" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="2014" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">updated_at</text>
+<text x="870" y="2013" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<line x1="123" y1="2026" x2="1597" y2="2026" stroke="#1f6f5c" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="142" y="2047" font-size="21" fill="#66756e">索引 2 · CHECK 3</text>
+<rect x="120" y="440" width="1480" height="424" rx="16" fill="#fffdf8" stroke="#1f6f5c" stroke-width="3" filter="url(#soft)"/>
+<path d="M 136,440 H 1584 Q 1600,440 1600,456 V 506 H 120 V 456 Q 120,440 136,440 Z" fill="#155245"/>
+<rect x="120" y="502" width="1480" height="4" fill="#d9b579" opacity="0.8"/>
+<text x="144" y="486" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#ffffff" letter-spacing="0.5">wallet_transactions</text>
+<text x="1576" y="484" text-anchor="end" font-size="27" fill="#f1e3c5">钱包流水  ·  8 列</text>
+<rect x="123" y="506" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="123" y="506" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="506" x2="1597" y2="506" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="142" y="515" width="42" height="22" rx="6" fill="#f3dfb4" stroke="#6b4716" stroke-opacity="0.45" stroke-width="1"/>
+<text x="163" y="532" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#6b4716">PK</text>
+<text x="276" y="534" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#17241f">id</text>
+<text x="870" y="533" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<rect x="123" y="546" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="546" x2="1597" y2="546" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="142" y="555" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="163" y="572" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="276" y="574" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">user_id</text>
+<text x="870" y="573" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="1330" y="573" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ users.id</text>
+<rect x="123" y="586" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="123" y="586" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="586" x2="1597" y2="586" stroke="#e9e1d1" stroke-width="1.2"/>
+<rect x="142" y="595" width="42" height="22" rx="6" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1"/>
+<text x="163" y="612" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#1f5d50">FK</text>
+<text x="276" y="614" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">order_id</text>
+<text x="870" y="613" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">bigint</text>
+<text x="1330" y="613" font-family="Consolas, 'Courier New', monospace" font-size="23" fill="#256552">→ orders.id</text>
+<text x="1578" y="613" text-anchor="end" font-family="Georgia, serif" font-size="21" fill="#9a7a45">NULL</text>
+<rect x="123" y="626" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="626" x2="1597" y2="626" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="654" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">txn_type</text>
+<text x="870" y="653" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(20)</text>
+<rect x="123" y="666" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="123" y="666" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="666" x2="1597" y2="666" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="694" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">amount</text>
+<text x="870" y="693" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">decimal(10,2)</text>
+<rect x="123" y="706" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="706" x2="1597" y2="706" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="734" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">balance_after</text>
+<text x="870" y="733" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">decimal(10,2)</text>
+<rect x="123" y="746" width="1474" height="40" fill="#fbf7ee"/>
+<rect x="123" y="746" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="746" x2="1597" y2="746" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="774" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">note</text>
+<text x="870" y="773" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">varchar(255)</text>
+<rect x="123" y="786" width="5" height="40" fill="#1f6f5c" opacity="0.55"/>
+<line x1="129" y1="786" x2="1597" y2="786" stroke="#e9e1d1" stroke-width="1.2"/>
+<text x="276" y="814" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#17241f">created_at</text>
+<text x="870" y="813" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#5a6a62">datetime</text>
+<line x1="123" y1="826" x2="1597" y2="826" stroke="#1f6f5c" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="142" y="847" font-size="21" fill="#66756e">索引 3 · CHECK 3</text>
+<line x1="860.0" y1="2178.0" x2="845.0" y2="2200.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="860.0" y1="2178.0" x2="860.0" y2="2200.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="860.0" y1="2178.0" x2="875.0" y2="2200.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="846.0" y1="2076.0" x2="874.0" y2="2076.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<text x="820.0" y="2183.1" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="900.0" y="2096.9" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">1</text>
+<line x1="5510.0" y1="1966.0" x2="5525.0" y2="1944.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="5510.0" y1="1966.0" x2="5510.0" y2="1944.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="5510.0" y1="1966.0" x2="5495.0" y2="1944.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="5524.0" y1="2188.0" x2="5496.0" y2="2188.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<text x="5470.0" y="1998.9" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="5550.0" y="2161.1" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">1</text>
+<line x1="3198.0" y1="566.0" x2="3220.0" y2="581.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="3198.0" y1="566.0" x2="3220.0" y2="566.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="3198.0" y1="566.0" x2="3220.0" y2="551.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="3162.0" y1="540.0" x2="3162.0" y2="512.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="3960.0" y1="886.0" x2="3975.0" y2="864.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="3960.0" y1="886.0" x2="3960.0" y2="864.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="3960.0" y1="886.0" x2="3945.0" y2="864.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="3974.0" y1="1348.0" x2="3946.0" y2="1348.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<text x="3920.0" y="962.9" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="4000.0" y="1277.1" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">1</text>
+<line x1="2794.8" y1="1246.0" x2="2809.8" y2="1224.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="2794.8" y1="1246.0" x2="2794.8" y2="1224.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="2794.8" y1="1246.0" x2="2779.8" y2="1224.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="3589.2" y1="1348.0" x2="3561.2" y2="1348.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<text x="2796.4" y="1256.9" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="3573.6" y="1343.1" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">1</text>
+<line x1="2025.2" y1="1246.0" x2="2040.2" y2="1224.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="2025.2" y1="1246.0" x2="2025.2" y2="1224.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="2025.2" y1="1246.0" x2="2010.2" y2="1224.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1258.8" y1="1348.0" x2="1230.8" y2="1348.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<text x="1943.6" y="1256.9" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="1326.4" y="1343.1" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">1</text>
+<line x1="3172.0" y1="2326.0" x2="3150.0" y2="2311.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="3172.0" y1="2326.0" x2="3150.0" y2="2326.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="3172.0" y1="2326.0" x2="3150.0" y2="2341.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="3208.0" y1="2272.0" x2="3208.0" y2="2300.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="2025.2" y1="2178.0" x2="2010.2" y2="2200.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="2025.2" y1="2178.0" x2="2025.2" y2="2200.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="2025.2" y1="2178.0" x2="2040.2" y2="2200.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1230.8" y1="2076.0" x2="1258.8" y2="2076.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<text x="1943.6" y="2183.1" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="1326.4" y="2096.9" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">1</text>
+<line x1="5125.2" y1="1006.0" x2="5140.2" y2="984.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="5125.2" y1="1006.0" x2="5125.2" y2="984.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="5125.2" y1="1006.0" x2="5110.2" y2="984.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="4358.8" y1="1348.0" x2="4330.8" y2="1348.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<text x="5043.6" y="1060.9" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="4426.4" y="1299.1" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">1</text>
+<line x1="4344.8" y1="1966.0" x2="4359.8" y2="1944.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="4344.8" y1="1966.0" x2="4344.8" y2="1944.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="4344.8" y1="1966.0" x2="4329.8" y2="1944.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="5139.2" y1="2188.0" x2="5111.2" y2="2188.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<text x="4346.4" y="1998.9" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="5123.6" y="2161.1" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">1</text>
+<line x1="4722.0" y1="1566.0" x2="4700.0" y2="1551.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="4722.0" y1="1566.0" x2="4700.0" y2="1566.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="4722.0" y1="1566.0" x2="4700.0" y2="1581.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="4758.0" y1="1432.0" x2="4758.0" y2="1460.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="3960.0" y1="1966.0" x2="3975.0" y2="1944.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="3960.0" y1="1966.0" x2="3960.0" y2="1944.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="3960.0" y1="1966.0" x2="3945.0" y2="1944.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="3974.0" y1="2188.0" x2="3946.0" y2="2188.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<text x="3920.0" y="1998.9" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="4000.0" y="2161.1" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">1</text>
+<line x1="2410.0" y1="1338.0" x2="2395.0" y2="1360.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="2410.0" y1="1338.0" x2="2410.0" y2="1360.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="2410.0" y1="1338.0" x2="2425.0" y2="1360.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="2396.0" y1="1236.0" x2="2424.0" y2="1236.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<text x="2370.0" y="1343.1" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="2450.0" y="1256.9" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">1</text>
+<line x1="3172.0" y1="1606.0" x2="3150.0" y2="1591.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="3172.0" y1="1606.0" x2="3150.0" y2="1606.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="3172.0" y1="1606.0" x2="3150.0" y2="1621.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="3208.0" y1="1432.0" x2="3208.0" y2="1460.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1648.0" y1="1566.0" x2="1670.0" y2="1581.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1648.0" y1="1566.0" x2="1670.0" y2="1566.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1648.0" y1="1566.0" x2="1670.0" y2="1551.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1612.0" y1="1460.0" x2="1612.0" y2="1432.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="1622.0" y1="606.0" x2="1600.0" y2="591.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1622.0" y1="606.0" x2="1600.0" y2="606.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1622.0" y1="606.0" x2="1600.0" y2="621.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="1658.0" y1="512.0" x2="1658.0" y2="540.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="860.0" y1="886.0" x2="875.0" y2="864.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="860.0" y1="886.0" x2="860.0" y2="864.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="860.0" y1="886.0" x2="845.0" y2="864.0" stroke="#2e5f52" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="874.0" y1="1348.0" x2="846.0" y2="1348.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<text x="820.0" y="962.9" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">N</text>
+<text x="900.0" y="1277.1" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">1</text>
+<path d="M 5273.2,440 L 5273.2,420 Q 5273.2,400 5253.2,400 L 2666.8,400 Q 2646.8,400 2646.8,420 L 2646.8,440" fill="none" stroke="#f9f6ee" stroke-width="9" stroke-linecap="round" opacity="0.85"/>
+<path d="M 5273.2,440 L 5273.2,420 Q 5273.2,400 5253.2,400 L 2666.8,400 Q 2646.8,400 2646.8,420 L 2646.8,440" fill="none" stroke="#2e5f52" stroke-width="3.6" stroke-dasharray="14 10" stroke-linecap="round"/>
+<line x1="5273.2" y1="440" x2="5258.2" y2="418.0" stroke="#2e5f52" stroke-width="3.2"/><line x1="5273.2" y1="440" x2="5273.2" y2="418.0" stroke="#2e5f52" stroke-width="3.2"/><line x1="5273.2" y1="440" x2="5288.2" y2="418.0" stroke="#2e5f52" stroke-width="3.2"/>
+<circle cx="5273.2" cy="404.0" r="7" fill="#f6f1e6" stroke="#2e5f52" stroke-width="3"/>
+<line x1="2632.8" y1="428.0" x2="2660.8" y2="428.0" stroke="#2e5f52" stroke-width="3.4" stroke-linecap="round"/>
+<text x="2606.8" y="416.0" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">1</text>
+<text x="5347.2" y="406.0" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#2e5f52" stroke="#f6f1e6" stroke-width="8" paint-order="stroke" stroke-linejoin="round">0..N</text>
+<text x="3960.0" y="390" text-anchor="middle" font-size="24" fill="#7a5a25">可空外键：showtime_seats.order_id → orders.id（订单 1 : 0..N 座位库存；虚线 + 空心圆 = 可选）</text>
+<rect x="104" y="3300" width="3020" height="690" rx="26" fill="#fffdf8" fill-opacity="0.86" stroke="#cdbfa3" stroke-width="2"/>
+<text x="140" y="3356" font-family="Georgia, serif" font-size="27" fill="#a87b3d" letter-spacing="5">LEGEND  ·  图例与读图方法</text>
+<rect x="140" y="3382" width="52" height="28" rx="7" fill="#f3dfb4" stroke="#6b4716" stroke-opacity="0.45" stroke-width="1.4"/>
+<text x="166" y="3404" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#6b4716">PK</text>
+<text x="206" y="3405" font-size="27" fill="#263a33">主键 Primary Key</text>
+<rect x="610" y="3382" width="52" height="28" rx="7" fill="#dcefe9" stroke="#1f5d50" stroke-opacity="0.45" stroke-width="1.4"/>
+<text x="636" y="3404" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#1f5d50">FK</text>
+<text x="676" y="3405" font-size="27" fill="#263a33">外键 Foreign Key</text>
+<rect x="1080" y="3382" width="52" height="28" rx="7" fill="#efe4f9" stroke="#5b3d86" stroke-opacity="0.45" stroke-width="1.4"/>
+<text x="1106" y="3404" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#5b3d86">UQ</text>
+<text x="1146" y="3405" font-size="27" fill="#263a33">唯一候选键 Unique</text>
+<text x="1556" y="3405" font-family="Georgia, serif" font-size="24" fill="#9a7a45">NULL</text><text x="1634" y="3405" font-size="27" fill="#263a33">可为空；未标 NULL 即 NOT NULL</text>
+<line x1="140" y1="3478" x2="300" y2="3478" stroke="#2e5f52" stroke-width="3.6"/>
+<line x1="140" y1="3478" x2="162" y2="3463" stroke="#2e5f52" stroke-width="3.2"/><line x1="140" y1="3478" x2="162" y2="3478" stroke="#2e5f52" stroke-width="3.2"/><line x1="140" y1="3478" x2="162" y2="3493" stroke="#2e5f52" stroke-width="3.2"/>
+<line x1="288" y1="3465" x2="288" y2="3491" stroke="#2e5f52" stroke-width="3.4"/>
+<text x="340" y="3487" font-size="27" fill="#263a33">乌鸦脚＝“多”端（子表 FK 列） · 单横线＝“一”端（父表 PK 列）</text>
+<circle cx="1010" cy="3478" r="7" fill="#fffdf8" stroke="#2e5f52" stroke-width="3"/><line x1="1010" y1="3478" x2="1080" y2="3478" stroke="#2e5f52" stroke-width="3.4" stroke-dasharray="12 8"/>
+<text x="1110" y="3487" font-size="27" fill="#263a33">虚线 + 空心圆＝可空外键（0..N）</text>
+<rect x="140" y="3526" width="42" height="30" rx="7" fill="#155245"/>
+<text x="196" y="3550" font-size="27" fill="#263a33">用户 / 账户</text>
+<rect x="480" y="3526" width="42" height="30" rx="7" fill="#6f362a"/>
+<text x="536" y="3550" font-size="27" fill="#263a33">内容 / 口碑</text>
+<rect x="820" y="3526" width="42" height="30" rx="7" fill="#2f486c"/>
+<text x="876" y="3550" font-size="27" fill="#263a33">影院 / 影厅</text>
+<rect x="1160" y="3526" width="42" height="30" rx="7" fill="#7f581b"/>
+<text x="1216" y="3550" font-size="27" fill="#263a33">场次 / 座位</text>
+<rect x="1500" y="3526" width="42" height="30" rx="7" fill="#1f563a"/>
+<text x="1556" y="3550" font-size="27" fill="#263a33">订单 / 票务</text>
+<text x="1820" y="3550" font-size="26" fill="#5f6f67">表头色＝所属业务域（五域 12 表）</text>
+<text x="140" y="3630" font-size="26" fill="#3e4f47">• 结构：12 张表按“交易票务—用户场次—内容影院”三层排布；表内列出全部 144 个字段（列名、类型、PK/FK/UQ、NULL、FK 目标）。</text>
+<text x="140" y="3674" font-size="26" fill="#3e4f47">• 合计：18 条外键（其中 2 条可空：wallet_transactions.order_id、showtime_seats.order_id）· 28 条 CHECK 约束 · 45 个索引（含主键/唯一键）。</text>
+<text x="140" y="3718" font-size="26" fill="#3e4f47">• 约束：金额统一 DECIMAL(10,2)；枚举与区间由 CHECK 守卫（如订单状态、座位类型、评分 1–5、钱包余额 ≥0）；复合唯一防重复座位/重复影评。</text>
+<text x="140" y="3762" font-size="26" fill="#3e4f47">• 计数：复合唯一另见各表底部脚注；每表行尾的“索引 n · CHECK n”统计来自 information_schema，索引数含 PK/UQ。</text>
+<rect x="3180" y="3300" width="3100" height="690" rx="26" fill="#fffdf8" fill-opacity="0.86" stroke="#cdbfa3" stroke-width="2"/>
+<text x="3216" y="3356" font-family="Georgia, serif" font-size="27" fill="#a87b3d" letter-spacing="5">18 FOREIGN KEYS  ·  外键关系一览（子表.列 → 父表.主键 · ON DELETE）</text>
+<text x="3216" y="3408" font-family="Consolas, monospace" font-size="24" fill="#20352e">wallet_transactions.order_id</text>
+<text x="3581" y="3408" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="3620" y="3408" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">orders.id</text>
+<text x="3906" y="3408" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">SET NULL · NULL</text>
+<text x="4716" y="3408" font-family="Consolas, monospace" font-size="24" fill="#20352e">wallet_transactions.user_id</text>
+<text x="5081" y="3408" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="5120" y="3408" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">users.id</text>
+<text x="5406" y="3408" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">RESTRICT</text>
+<text x="3216" y="3462" font-family="Consolas, monospace" font-size="24" fill="#20352e">orders.showtime_id</text>
+<text x="3581" y="3462" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="3620" y="3462" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">showtimes.id</text>
+<text x="3906" y="3462" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">RESTRICT</text>
+<text x="4716" y="3462" font-family="Consolas, monospace" font-size="24" fill="#20352e">orders.user_id</text>
+<text x="5081" y="3462" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="5120" y="3462" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">users.id</text>
+<text x="5406" y="3462" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">RESTRICT</text>
+<text x="3216" y="3516" font-family="Consolas, monospace" font-size="24" fill="#20352e">order_seats.order_id</text>
+<text x="3581" y="3516" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="3620" y="3516" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">orders.id</text>
+<text x="3906" y="3516" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">CASCADE</text>
+<text x="4716" y="3516" font-family="Consolas, monospace" font-size="24" fill="#20352e">order_seats.showtime_id</text>
+<text x="5081" y="3516" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="5120" y="3516" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">showtimes.id</text>
+<text x="5406" y="3516" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">RESTRICT</text>
+<text x="3216" y="3570" font-family="Consolas, monospace" font-size="24" fill="#20352e">showtime_seats.order_id</text>
+<text x="3581" y="3570" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="3620" y="3570" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">orders.id</text>
+<text x="3906" y="3570" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">SET NULL · NULL</text>
+<text x="4716" y="3570" font-family="Consolas, monospace" font-size="24" fill="#20352e">showtime_seats.showtime_id</text>
+<text x="5081" y="3570" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="5120" y="3570" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">showtimes.id</text>
+<text x="5406" y="3570" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">CASCADE</text>
+<text x="3216" y="3624" font-family="Consolas, monospace" font-size="24" fill="#20352e">tickets.order_id</text>
+<text x="3581" y="3624" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="3620" y="3624" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">orders.id</text>
+<text x="3906" y="3624" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">CASCADE</text>
+<text x="4716" y="3624" font-family="Consolas, monospace" font-size="24" fill="#20352e">tickets.showtime_id</text>
+<text x="5081" y="3624" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="5120" y="3624" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">showtimes.id</text>
+<text x="5406" y="3624" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">RESTRICT</text>
+<text x="3216" y="3678" font-family="Consolas, monospace" font-size="24" fill="#20352e">tickets.user_id</text>
+<text x="3581" y="3678" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="3620" y="3678" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">users.id</text>
+<text x="3906" y="3678" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">RESTRICT</text>
+<text x="4716" y="3678" font-family="Consolas, monospace" font-size="24" fill="#20352e">showtimes.cinema_id</text>
+<text x="5081" y="3678" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="5120" y="3678" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">cinemas.id</text>
+<text x="5406" y="3678" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">RESTRICT</text>
+<text x="3216" y="3732" font-family="Consolas, monospace" font-size="24" fill="#20352e">showtimes.hall_id</text>
+<text x="3581" y="3732" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="3620" y="3732" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">halls.id</text>
+<text x="3906" y="3732" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">RESTRICT</text>
+<text x="4716" y="3732" font-family="Consolas, monospace" font-size="24" fill="#20352e">showtimes.movie_id</text>
+<text x="5081" y="3732" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="5120" y="3732" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">movies.id</text>
+<text x="5406" y="3732" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">RESTRICT</text>
+<text x="3216" y="3786" font-family="Consolas, monospace" font-size="24" fill="#20352e">halls.cinema_id</text>
+<text x="3581" y="3786" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="3620" y="3786" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">cinemas.id</text>
+<text x="3906" y="3786" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">RESTRICT</text>
+<text x="4716" y="3786" font-family="Consolas, monospace" font-size="24" fill="#20352e">auth_sessions.user_id</text>
+<text x="5081" y="3786" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="5120" y="3786" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">users.id</text>
+<text x="5406" y="3786" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">CASCADE</text>
+<text x="3216" y="3840" font-family="Consolas, monospace" font-size="24" fill="#20352e">reviews.movie_id</text>
+<text x="3581" y="3840" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="3620" y="3840" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">movies.id</text>
+<text x="3906" y="3840" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">CASCADE</text>
+<text x="4716" y="3840" font-family="Consolas, monospace" font-size="24" fill="#20352e">reviews.user_id</text>
+<text x="5081" y="3840" font-family="Georgia, serif" font-size="24" fill="#8a6a32">→</text>
+<text x="5120" y="3840" font-family="Consolas, monospace" font-size="24" font-weight="700" fill="#1f5d50">users.id</text>
+<text x="5406" y="3840" font-family="Consolas, monospace" font-size="20" fill="#6b5a38">CASCADE</text>
+<text x="3216" y="3940" font-size="24" fill="#5f6f67">CASCADE：auth_sessions / order_seats / reviews / tickets(订单→票) / showtime_seats(场次→座位) · SET NULL：wallet_transactions.order_id、showtime_seats.order_id · 其余 RESTRICT 保护主数据。</text>
+<rect y="4090" width="6400" height="435" fill="url(#ftr)"/>
+<rect y="4090" width="6400" height="4" fill="url(#goldg)"/>
+<text x="104" y="4146" font-family="Georgia, serif" font-size="26" fill="#e6c88f" letter-spacing="5">NOTES  ·  读图注释</text>
+<text x="104" y="4194" font-size="25" fill="#e9efe9">① 本图为《数据库 E-R 结构图（概念模型）》对应的逻辑设计（关系模式）：12 表 · 144 列 · 18 外键 · 28 CHECK · 45 索引；全部来自 cinemora 库 information_schema 实测（MySQL 8.0 InnoDB / utf8mb4）。</text>
+<text x="104" y="4232" font-size="25" fill="#bcd2c9">② 行内“→ 表.列”为该外键的引用目标；乌鸦脚在子表（FK）端、单横线在父表（PK）端；虚线与空心圆表示可空外键（order_id 可为 NULL），对应 1 : 0..N。</text>
+<text x="104" y="4270" font-size="25" fill="#bcd2c9">③ 复合唯一：halls(cinema_id,name) · order_seats(order_id,seat_no) · reviews(movie_id,user_id) · showtime_seats(showtime_id,seat_no) · tickets(order_id,seat_no) · tickets.ticket_no 等单列唯一以 UQ 标注。</text>
+<text x="104" y="4308" font-size="25" fill="#bcd2c9">④ 设计要点：座位库存按 (showtime_id, seat_no) 每场一行，锁座/售出通过条件 UPDATE + 订单号回填；电子票与订单、用户、场次三重归属；订单保留会员等级与金额快照；流水 balance_after 留痕；删除规则按业务可审计性选择。</text>
+<text x="104" y="4346" font-size="25" fill="#e9efe9">⑤ E-R 概念模型中的用户—影片“评论”M:N 已落为 reviews 表（movie_id+user_id 唯一）；订单—座位 M:N 落为 order_seats / tickets / showtime_seats；概念模型未画出的 2 条外键（showtimes.cinema_id、showtime_seats.order_id）在“18 FOREIGN KEYS”中完整保留。</text>
+<text x="104" y="4501" font-family="Georgia, serif" font-size="23" fill="#7fa79b" letter-spacing="3">CINEMORA 5.2  ·  DATABASE DESIGN  ·  LOGICAL RELATIONAL SCHEMA  ·  CROW'S FOOT NOTATION</text>
+<text x="6296" y="4501" text-anchor="end" font-family="Georgia, serif" font-size="23" fill="#7fa79b" letter-spacing="2">SOURCE: MYSQL INFORMATION_SCHEMA  ·  6400×4525</text>
+</svg>

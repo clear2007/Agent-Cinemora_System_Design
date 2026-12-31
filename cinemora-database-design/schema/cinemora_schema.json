@@ -1,0 +1,1933 @@
+{
+ "database": "cinemora",
+ "engine": "InnoDB",
+ "charset": "utf8mb4",
+ "counts": {
+  "tables": 12,
+  "columns": 144,
+  "fks": 18,
+  "checks": 28,
+  "indexes": 45
+ },
+ "tables": [
+  {
+   "name": "auth_sessions",
+   "comment": "",
+   "columns": [
+    {
+     "name": "token_hash",
+     "type": "char(64)",
+     "nullable": false,
+     "default": "",
+     "key": "PRI",
+     "extra": ""
+    },
+    {
+     "name": "user_id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "expires_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "created_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED"
+    }
+   ],
+   "fks": [
+    {
+     "name": "fk_auth_sessions_user",
+     "column": "user_id",
+     "ref_table": "users",
+     "ref_column": "id",
+     "on_delete": "CASCADE",
+     "on_update": "NO ACTION"
+    }
+   ],
+   "checks": [],
+   "indexes": [
+    {
+     "name": "idx_auth_sessions_expires",
+     "unique": false,
+     "columns": [
+      "expires_at"
+     ]
+    },
+    {
+     "name": "idx_auth_sessions_user",
+     "unique": false,
+     "columns": [
+      "user_id"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "columns": [
+      "token_hash"
+     ]
+    }
+   ],
+   "pk": [
+    "token_hash"
+   ]
+  },
+  {
+   "name": "cinemas",
+   "comment": "",
+   "columns": [
+    {
+     "name": "id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "PRI",
+     "extra": "auto_increment"
+    },
+    {
+     "name": "slug",
+     "type": "varchar(80)",
+     "nullable": false,
+     "default": "",
+     "key": "UNI",
+     "extra": ""
+    },
+    {
+     "name": "name",
+     "type": "varchar(100)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "city",
+     "type": "varchar(32)",
+     "nullable": false,
+     "default": "临川",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "district",
+     "type": "varchar(32)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "address",
+     "type": "varchar(200)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "latitude",
+     "type": "decimal(10,7)",
+     "nullable": true,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "longitude",
+     "type": "decimal(10,7)",
+     "nullable": true,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "phone",
+     "type": "varchar(32)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "description",
+     "type": "varchar(1000)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "facilities",
+     "type": "varchar(500)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "accent",
+     "type": "varchar(16)",
+     "nullable": false,
+     "default": "#C08354",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "sort_order",
+     "type": "int",
+     "nullable": false,
+     "default": "0",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "status",
+     "type": "varchar(16)",
+     "nullable": false,
+     "default": "ACTIVE",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "created_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED"
+    },
+    {
+     "name": "updated_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP"
+    }
+   ],
+   "fks": [],
+   "checks": [
+    {
+     "name": "ck_cinemas_status",
+     "clause": "(`status` in (_utf8mb4\\'ACTIVE\\',_utf8mb4\\'INACTIVE\\'))"
+    }
+   ],
+   "indexes": [
+    {
+     "name": "idx_cinemas_sort",
+     "unique": false,
+     "columns": [
+      "sort_order",
+      "id"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "columns": [
+      "id"
+     ]
+    },
+    {
+     "name": "uk_cinemas_slug",
+     "unique": true,
+     "columns": [
+      "slug"
+     ]
+    }
+   ],
+   "pk": [
+    "id"
+   ]
+  },
+  {
+   "name": "halls",
+   "comment": "",
+   "columns": [
+    {
+     "name": "id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "PRI",
+     "extra": "auto_increment"
+    },
+    {
+     "name": "cinema_id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "name",
+     "type": "varchar(64)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "hall_type",
+     "type": "varchar(64)",
+     "nullable": false,
+     "default": "标准厅",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "screen_format",
+     "type": "varchar(64)",
+     "nullable": false,
+     "default": "激光 2D",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "sound_format",
+     "type": "varchar(64)",
+     "nullable": false,
+     "default": "环绕声",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "rows_count",
+     "type": "tinyint unsigned",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "cols_count",
+     "type": "tinyint unsigned",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "aisle_after",
+     "type": "varchar(100)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "status",
+     "type": "varchar(16)",
+     "nullable": false,
+     "default": "ACTIVE",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "created_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED"
+    },
+    {
+     "name": "updated_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP"
+    }
+   ],
+   "fks": [
+    {
+     "name": "fk_halls_cinema",
+     "column": "cinema_id",
+     "ref_table": "cinemas",
+     "ref_column": "id",
+     "on_delete": "RESTRICT",
+     "on_update": "NO ACTION"
+    }
+   ],
+   "checks": [
+    {
+     "name": "ck_halls_cols",
+     "clause": "(`cols_count` between 1 and 24)"
+    },
+    {
+     "name": "ck_halls_rows",
+     "clause": "(`rows_count` between 1 and 26)"
+    },
+    {
+     "name": "ck_halls_status",
+     "clause": "(`status` in (_utf8mb4\\'ACTIVE\\',_utf8mb4\\'INACTIVE\\'))"
+    }
+   ],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "columns": [
+      "id"
+     ]
+    },
+    {
+     "name": "uk_halls_cinema_name",
+     "unique": true,
+     "columns": [
+      "cinema_id",
+      "name"
+     ]
+    }
+   ],
+   "pk": [
+    "id"
+   ]
+  },
+  {
+   "name": "movies",
+   "comment": "",
+   "columns": [
+    {
+     "name": "id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "PRI",
+     "extra": "auto_increment"
+    },
+    {
+     "name": "slug",
+     "type": "varchar(80)",
+     "nullable": false,
+     "default": "",
+     "key": "UNI",
+     "extra": ""
+    },
+    {
+     "name": "edition_no",
+     "type": "varchar(8)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "title",
+     "type": "varchar(100)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "original_title",
+     "type": "varchar(160)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "tagline",
+     "type": "varchar(200)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "synopsis",
+     "type": "text",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "director",
+     "type": "varchar(64)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "cast_list",
+     "type": "varchar(500)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "genre",
+     "type": "varchar(100)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "language",
+     "type": "varchar(32)",
+     "nullable": false,
+     "default": "国语",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "region",
+     "type": "varchar(32)",
+     "nullable": false,
+     "default": "中国大陆",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "duration_min",
+     "type": "smallint",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "release_date",
+     "type": "date",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "curator_score",
+     "type": "decimal(3,1)",
+     "nullable": false,
+     "default": "8.0",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "accent_color",
+     "type": "varchar(16)",
+     "nullable": false,
+     "default": "#C08354",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "moods",
+     "type": "varchar(500)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "curator_note",
+     "type": "varchar(500)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "poster_url",
+     "type": "varchar(500)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "status",
+     "type": "varchar(16)",
+     "nullable": false,
+     "default": "NOW_SHOWING",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "created_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED"
+    },
+    {
+     "name": "updated_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP"
+    }
+   ],
+   "fks": [],
+   "checks": [
+    {
+     "name": "ck_movies_duration",
+     "clause": "(`duration_min` between 30 and 300)"
+    },
+    {
+     "name": "ck_movies_score",
+     "clause": "(`curator_score` between 0 and 10)"
+    },
+    {
+     "name": "ck_movies_status",
+     "clause": "(`status` in (_utf8mb4\\'NOW_SHOWING\\',_utf8mb4\\'COMING_SOON\\',_utf8mb4\\'ARCHIVED\\'))"
+    }
+   ],
+   "indexes": [
+    {
+     "name": "idx_movies_status",
+     "unique": false,
+     "columns": [
+      "status",
+      "id"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "columns": [
+      "id"
+     ]
+    },
+    {
+     "name": "uk_movies_slug",
+     "unique": true,
+     "columns": [
+      "slug"
+     ]
+    }
+   ],
+   "pk": [
+    "id"
+   ]
+  },
+  {
+   "name": "order_seats",
+   "comment": "",
+   "columns": [
+    {
+     "name": "id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "PRI",
+     "extra": "auto_increment"
+    },
+    {
+     "name": "order_id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "showtime_id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "seat_no",
+     "type": "varchar(8)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "row_no",
+     "type": "tinyint unsigned",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "col_no",
+     "type": "tinyint unsigned",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "seat_type",
+     "type": "varchar(16)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "unit_price",
+     "type": "decimal(10,2)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    }
+   ],
+   "fks": [
+    {
+     "name": "fk_order_seats_order",
+     "column": "order_id",
+     "ref_table": "orders",
+     "ref_column": "id",
+     "on_delete": "CASCADE",
+     "on_update": "NO ACTION"
+    },
+    {
+     "name": "fk_order_seats_showtime",
+     "column": "showtime_id",
+     "ref_table": "showtimes",
+     "ref_column": "id",
+     "on_delete": "RESTRICT",
+     "on_update": "NO ACTION"
+    }
+   ],
+   "checks": [
+    {
+     "name": "ck_order_seats_type",
+     "clause": "(`seat_type` in (_utf8mb4\\'STANDARD\\',_utf8mb4\\'PRIME\\'))"
+    }
+   ],
+   "indexes": [
+    {
+     "name": "idx_order_seats_showtime",
+     "unique": false,
+     "columns": [
+      "showtime_id"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "columns": [
+      "id"
+     ]
+    },
+    {
+     "name": "uk_order_seats_no",
+     "unique": true,
+     "columns": [
+      "order_id",
+      "seat_no"
+     ]
+    }
+   ],
+   "pk": [
+    "id"
+   ]
+  },
+  {
+   "name": "orders",
+   "comment": "",
+   "columns": [
+    {
+     "name": "id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "PRI",
+     "extra": "auto_increment"
+    },
+    {
+     "name": "order_no",
+     "type": "varchar(32)",
+     "nullable": false,
+     "default": "",
+     "key": "UNI",
+     "extra": ""
+    },
+    {
+     "name": "user_id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "showtime_id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "status",
+     "type": "varchar(20)",
+     "nullable": false,
+     "default": "PENDING_PAYMENT",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "seat_count",
+     "type": "tinyint unsigned",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "total_amount",
+     "type": "decimal(10,2)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "subtotal",
+     "type": "decimal(10,2)",
+     "nullable": false,
+     "default": "0.00",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "discount_amount",
+     "type": "decimal(10,2)",
+     "nullable": false,
+     "default": "0.00",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "member_tier",
+     "type": "varchar(16)",
+     "nullable": false,
+     "default": "STANDARD",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "issued_at",
+     "type": "datetime",
+     "nullable": true,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "stub_deleted_at",
+     "type": "datetime",
+     "nullable": true,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "hold_expires_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "paid_at",
+     "type": "datetime",
+     "nullable": true,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "closed_at",
+     "type": "datetime",
+     "nullable": true,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "created_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "MUL",
+     "extra": "DEFAULT_GENERATED"
+    },
+    {
+     "name": "updated_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP"
+    }
+   ],
+   "fks": [
+    {
+     "name": "fk_orders_showtime",
+     "column": "showtime_id",
+     "ref_table": "showtimes",
+     "ref_column": "id",
+     "on_delete": "RESTRICT",
+     "on_update": "NO ACTION"
+    },
+    {
+     "name": "fk_orders_user",
+     "column": "user_id",
+     "ref_table": "users",
+     "ref_column": "id",
+     "on_delete": "RESTRICT",
+     "on_update": "NO ACTION"
+    }
+   ],
+   "checks": [
+    {
+     "name": "ck_orders_member_tier",
+     "clause": "(`member_tier` in (_utf8mb4\\'STANDARD\\',_utf8mb4\\'VIP\\',_utf8mb4\\'STUDENT\\'))"
+    },
+    {
+     "name": "ck_orders_seat_count",
+     "clause": "(`seat_count` between 1 and 8)"
+    },
+    {
+     "name": "ck_orders_status",
+     "clause": "(`status` in (_utf8mb4\\'PENDING_PAYMENT\\',_utf8mb4\\'PAID\\',_utf8mb4\\'CANCELLED\\',_utf8mb4\\'REFUNDED\\',_utf8mb4\\'EXPIRED\\'))"
+    },
+    {
+     "name": "ck_orders_total",
+     "clause": "(`total_amount` > 0)"
+    }
+   ],
+   "indexes": [
+    {
+     "name": "idx_orders_created",
+     "unique": false,
+     "columns": [
+      "created_at"
+     ]
+    },
+    {
+     "name": "idx_orders_expiry",
+     "unique": false,
+     "columns": [
+      "status",
+      "hold_expires_at"
+     ]
+    },
+    {
+     "name": "idx_orders_paid",
+     "unique": false,
+     "columns": [
+      "paid_at"
+     ]
+    },
+    {
+     "name": "idx_orders_showtime",
+     "unique": false,
+     "columns": [
+      "showtime_id",
+      "status"
+     ]
+    },
+    {
+     "name": "idx_orders_user",
+     "unique": false,
+     "columns": [
+      "user_id",
+      "created_at"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "columns": [
+      "id"
+     ]
+    },
+    {
+     "name": "uk_orders_order_no",
+     "unique": true,
+     "columns": [
+      "order_no"
+     ]
+    }
+   ],
+   "pk": [
+    "id"
+   ]
+  },
+  {
+   "name": "reviews",
+   "comment": "",
+   "columns": [
+    {
+     "name": "id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "PRI",
+     "extra": "auto_increment"
+    },
+    {
+     "name": "movie_id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "user_id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "rating",
+     "type": "tinyint unsigned",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "content",
+     "type": "varchar(500)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "verified_purchase",
+     "type": "tinyint(1)",
+     "nullable": false,
+     "default": "0",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "status",
+     "type": "varchar(16)",
+     "nullable": false,
+     "default": "PUBLISHED",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "created_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED"
+    },
+    {
+     "name": "updated_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP"
+    }
+   ],
+   "fks": [
+    {
+     "name": "fk_reviews_movie",
+     "column": "movie_id",
+     "ref_table": "movies",
+     "ref_column": "id",
+     "on_delete": "CASCADE",
+     "on_update": "NO ACTION"
+    },
+    {
+     "name": "fk_reviews_user",
+     "column": "user_id",
+     "ref_table": "users",
+     "ref_column": "id",
+     "on_delete": "CASCADE",
+     "on_update": "NO ACTION"
+    }
+   ],
+   "checks": [
+    {
+     "name": "ck_reviews_content",
+     "clause": "(char_length(`content`) between 1 and 500)"
+    },
+    {
+     "name": "ck_reviews_rating",
+     "clause": "(`rating` between 1 and 5)"
+    },
+    {
+     "name": "ck_reviews_status",
+     "clause": "(`status` in (_utf8mb4\\'PUBLISHED\\',_utf8mb4\\'HIDDEN\\'))"
+    }
+   ],
+   "indexes": [
+    {
+     "name": "idx_reviews_movie_status",
+     "unique": false,
+     "columns": [
+      "movie_id",
+      "status",
+      "created_at"
+     ]
+    },
+    {
+     "name": "idx_reviews_user",
+     "unique": false,
+     "columns": [
+      "user_id"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "columns": [
+      "id"
+     ]
+    },
+    {
+     "name": "uk_reviews_movie_user",
+     "unique": true,
+     "columns": [
+      "movie_id",
+      "user_id"
+     ]
+    }
+   ],
+   "pk": [
+    "id"
+   ]
+  },
+  {
+   "name": "showtime_seats",
+   "comment": "",
+   "columns": [
+    {
+     "name": "id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "PRI",
+     "extra": "auto_increment"
+    },
+    {
+     "name": "showtime_id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "seat_no",
+     "type": "varchar(8)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "row_no",
+     "type": "tinyint unsigned",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "col_no",
+     "type": "tinyint unsigned",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "seat_type",
+     "type": "varchar(16)",
+     "nullable": false,
+     "default": "STANDARD",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "price",
+     "type": "decimal(10,2)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "status",
+     "type": "varchar(16)",
+     "nullable": false,
+     "default": "AVAILABLE",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "order_id",
+     "type": "bigint",
+     "nullable": true,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "lock_expires_at",
+     "type": "datetime",
+     "nullable": true,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "updated_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP"
+    }
+   ],
+   "fks": [
+    {
+     "name": "fk_showtime_seats_order",
+     "column": "order_id",
+     "ref_table": "orders",
+     "ref_column": "id",
+     "on_delete": "SET NULL",
+     "on_update": "NO ACTION"
+    },
+    {
+     "name": "fk_showtime_seats_showtime",
+     "column": "showtime_id",
+     "ref_table": "showtimes",
+     "ref_column": "id",
+     "on_delete": "CASCADE",
+     "on_update": "NO ACTION"
+    }
+   ],
+   "checks": [
+    {
+     "name": "ck_showtime_seats_price",
+     "clause": "(`price` >= 0)"
+    },
+    {
+     "name": "ck_showtime_seats_status",
+     "clause": "(`status` in (_utf8mb4\\'AVAILABLE\\',_utf8mb4\\'LOCKED\\',_utf8mb4\\'SOLD\\'))"
+    },
+    {
+     "name": "ck_showtime_seats_type",
+     "clause": "(`seat_type` in (_utf8mb4\\'STANDARD\\',_utf8mb4\\'PRIME\\'))"
+    }
+   ],
+   "indexes": [
+    {
+     "name": "idx_showtime_seats_expiry",
+     "unique": false,
+     "columns": [
+      "status",
+      "lock_expires_at"
+     ]
+    },
+    {
+     "name": "idx_showtime_seats_order",
+     "unique": false,
+     "columns": [
+      "order_id"
+     ]
+    },
+    {
+     "name": "idx_showtime_seats_status",
+     "unique": false,
+     "columns": [
+      "showtime_id",
+      "status"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "columns": [
+      "id"
+     ]
+    },
+    {
+     "name": "uk_showtime_seats_no",
+     "unique": true,
+     "columns": [
+      "showtime_id",
+      "seat_no"
+     ]
+    }
+   ],
+   "pk": [
+    "id"
+   ]
+  },
+  {
+   "name": "showtimes",
+   "comment": "",
+   "columns": [
+    {
+     "name": "id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "PRI",
+     "extra": "auto_increment"
+    },
+    {
+     "name": "movie_id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "cinema_id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "hall_id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "starts_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "ends_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "price",
+     "type": "decimal(10,2)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "format_label",
+     "type": "varchar(80)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "language_label",
+     "type": "varchar(80)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "status",
+     "type": "varchar(16)",
+     "nullable": false,
+     "default": "ON_SALE",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "created_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED"
+    },
+    {
+     "name": "updated_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP"
+    }
+   ],
+   "fks": [
+    {
+     "name": "fk_showtimes_cinema",
+     "column": "cinema_id",
+     "ref_table": "cinemas",
+     "ref_column": "id",
+     "on_delete": "RESTRICT",
+     "on_update": "NO ACTION"
+    },
+    {
+     "name": "fk_showtimes_hall",
+     "column": "hall_id",
+     "ref_table": "halls",
+     "ref_column": "id",
+     "on_delete": "RESTRICT",
+     "on_update": "NO ACTION"
+    },
+    {
+     "name": "fk_showtimes_movie",
+     "column": "movie_id",
+     "ref_table": "movies",
+     "ref_column": "id",
+     "on_delete": "RESTRICT",
+     "on_update": "NO ACTION"
+    }
+   ],
+   "checks": [
+    {
+     "name": "ck_showtimes_price",
+     "clause": "((`price` > 0) and (`price` <= 500))"
+    },
+    {
+     "name": "ck_showtimes_status",
+     "clause": "(`status` in (_utf8mb4\\'ON_SALE\\',_utf8mb4\\'CANCELLED\\'))"
+    },
+    {
+     "name": "ck_showtimes_time",
+     "clause": "(`ends_at` > `starts_at`)"
+    }
+   ],
+   "indexes": [
+    {
+     "name": "idx_showtimes_cinema",
+     "unique": false,
+     "columns": [
+      "cinema_id",
+      "starts_at"
+     ]
+    },
+    {
+     "name": "idx_showtimes_hall",
+     "unique": false,
+     "columns": [
+      "hall_id",
+      "starts_at"
+     ]
+    },
+    {
+     "name": "idx_showtimes_movie",
+     "unique": false,
+     "columns": [
+      "movie_id",
+      "starts_at"
+     ]
+    },
+    {
+     "name": "idx_showtimes_starts",
+     "unique": false,
+     "columns": [
+      "starts_at",
+      "status"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "columns": [
+      "id"
+     ]
+    }
+   ],
+   "pk": [
+    "id"
+   ]
+  },
+  {
+   "name": "tickets",
+   "comment": "",
+   "columns": [
+    {
+     "name": "id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "PRI",
+     "extra": "auto_increment"
+    },
+    {
+     "name": "ticket_no",
+     "type": "varchar(32)",
+     "nullable": false,
+     "default": "",
+     "key": "UNI",
+     "extra": ""
+    },
+    {
+     "name": "order_id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "user_id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "showtime_id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "seat_no",
+     "type": "varchar(8)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "status",
+     "type": "varchar(16)",
+     "nullable": false,
+     "default": "VALID",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "qr_payload",
+     "type": "varchar(255)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "issued_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED"
+    },
+    {
+     "name": "used_at",
+     "type": "datetime",
+     "nullable": true,
+     "default": "",
+     "key": "",
+     "extra": ""
+    }
+   ],
+   "fks": [
+    {
+     "name": "fk_tickets_order",
+     "column": "order_id",
+     "ref_table": "orders",
+     "ref_column": "id",
+     "on_delete": "CASCADE",
+     "on_update": "NO ACTION"
+    },
+    {
+     "name": "fk_tickets_showtime",
+     "column": "showtime_id",
+     "ref_table": "showtimes",
+     "ref_column": "id",
+     "on_delete": "RESTRICT",
+     "on_update": "NO ACTION"
+    },
+    {
+     "name": "fk_tickets_user",
+     "column": "user_id",
+     "ref_table": "users",
+     "ref_column": "id",
+     "on_delete": "RESTRICT",
+     "on_update": "NO ACTION"
+    }
+   ],
+   "checks": [
+    {
+     "name": "ck_tickets_status",
+     "clause": "(`status` in (_utf8mb4\\'VALID\\',_utf8mb4\\'USED\\',_utf8mb4\\'VOID\\'))"
+    }
+   ],
+   "indexes": [
+    {
+     "name": "idx_tickets_showtime",
+     "unique": false,
+     "columns": [
+      "showtime_id"
+     ]
+    },
+    {
+     "name": "idx_tickets_user",
+     "unique": false,
+     "columns": [
+      "user_id",
+      "status"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "columns": [
+      "id"
+     ]
+    },
+    {
+     "name": "uk_tickets_order_seat",
+     "unique": true,
+     "columns": [
+      "order_id",
+      "seat_no"
+     ]
+    },
+    {
+     "name": "uk_tickets_ticket_no",
+     "unique": true,
+     "columns": [
+      "ticket_no"
+     ]
+    }
+   ],
+   "pk": [
+    "id"
+   ]
+  },
+  {
+   "name": "users",
+   "comment": "",
+   "columns": [
+    {
+     "name": "id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "PRI",
+     "extra": "auto_increment"
+    },
+    {
+     "name": "username",
+     "type": "varchar(32)",
+     "nullable": false,
+     "default": "",
+     "key": "UNI",
+     "extra": ""
+    },
+    {
+     "name": "password_hash",
+     "type": "varchar(255)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "display_name",
+     "type": "varchar(64)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "phone",
+     "type": "varchar(32)",
+     "nullable": true,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "avatar_url",
+     "type": "mediumtext",
+     "nullable": true,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "member_tier",
+     "type": "varchar(16)",
+     "nullable": false,
+     "default": "STANDARD",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "member_expires_at",
+     "type": "datetime",
+     "nullable": true,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "member_since",
+     "type": "datetime",
+     "nullable": true,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "student_school",
+     "type": "varchar(80)",
+     "nullable": true,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "student_no",
+     "type": "varchar(32)",
+     "nullable": true,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "role",
+     "type": "varchar(16)",
+     "nullable": false,
+     "default": "AUDIENCE",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "balance",
+     "type": "decimal(10,2)",
+     "nullable": false,
+     "default": "0.00",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "created_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED"
+    },
+    {
+     "name": "updated_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED on update CURRENT_TIMESTAMP"
+    }
+   ],
+   "fks": [],
+   "checks": [
+    {
+     "name": "ck_users_balance",
+     "clause": "(`balance` >= 0)"
+    },
+    {
+     "name": "ck_users_member_tier",
+     "clause": "(`member_tier` in (_utf8mb4\\'STANDARD\\',_utf8mb4\\'VIP\\',_utf8mb4\\'STUDENT\\'))"
+    },
+    {
+     "name": "ck_users_role",
+     "clause": "(`role` in (_utf8mb4\\'AUDIENCE\\',_utf8mb4\\'ADMIN\\'))"
+    }
+   ],
+   "indexes": [
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "columns": [
+      "id"
+     ]
+    },
+    {
+     "name": "uk_users_username",
+     "unique": true,
+     "columns": [
+      "username"
+     ]
+    }
+   ],
+   "pk": [
+    "id"
+   ]
+  },
+  {
+   "name": "wallet_transactions",
+   "comment": "",
+   "columns": [
+    {
+     "name": "id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "PRI",
+     "extra": "auto_increment"
+    },
+    {
+     "name": "user_id",
+     "type": "bigint",
+     "nullable": false,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "order_id",
+     "type": "bigint",
+     "nullable": true,
+     "default": "",
+     "key": "MUL",
+     "extra": ""
+    },
+    {
+     "name": "txn_type",
+     "type": "varchar(20)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "amount",
+     "type": "decimal(10,2)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "balance_after",
+     "type": "decimal(10,2)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "note",
+     "type": "varchar(255)",
+     "nullable": false,
+     "default": "",
+     "key": "",
+     "extra": ""
+    },
+    {
+     "name": "created_at",
+     "type": "datetime",
+     "nullable": false,
+     "default": "CURRENT_TIMESTAMP",
+     "key": "",
+     "extra": "DEFAULT_GENERATED"
+    }
+   ],
+   "fks": [
+    {
+     "name": "fk_wallet_order",
+     "column": "order_id",
+     "ref_table": "orders",
+     "ref_column": "id",
+     "on_delete": "SET NULL",
+     "on_update": "NO ACTION"
+    },
+    {
+     "name": "fk_wallet_user",
+     "column": "user_id",
+     "ref_table": "users",
+     "ref_column": "id",
+     "on_delete": "RESTRICT",
+     "on_update": "NO ACTION"
+    }
+   ],
+   "checks": [
+    {
+     "name": "ck_wallet_amount",
+     "clause": "(`amount` <> 0)"
+    },
+    {
+     "name": "ck_wallet_balance",
+     "clause": "(`balance_after` >= 0)"
+    },
+    {
+     "name": "ck_wallet_type",
+     "clause": "(`txn_type` in (_utf8mb4\\'WELCOME_BONUS\\',_utf8mb4\\'PAYMENT\\',_utf8mb4\\'REFUND\\',_utf8mb4\\'MEMBERSHIP\\',_utf8mb4\\'TOPUP\\'))"
+    }
+   ],
+   "indexes": [
+    {
+     "name": "idx_wallet_order",
+     "unique": false,
+     "columns": [
+      "order_id"
+     ]
+    },
+    {
+     "name": "idx_wallet_user",
+     "unique": false,
+     "columns": [
+      "user_id",
+      "created_at"
+     ]
+    },
+    {
+     "name": "PRIMARY",
+     "unique": true,
+     "columns": [
+      "id"
+     ]
+    }
+   ],
+   "pk": [
+    "id"
+   ]
+  }
+ ]
+}
